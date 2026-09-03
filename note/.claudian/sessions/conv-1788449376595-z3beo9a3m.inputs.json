@@ -53,6 +53,19 @@
       "contentDigest": "2ed828ea92a5df35159e724c0513d852473a0840d4d3c0888291b2d2155d1dd4",
       "providerUserMessageId": "6dc8cff8-1f7c-4d33-92dd-9efd46073292",
       "providerAssistantMessageId": "8b755445-4043-4a0e-9ecc-7f0418332b8f"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788452609766-fy2acap",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1788452609761-w7g48h2",
+      "timestamp": 1788452609761,
+      "rawDisplayText": "帮我看看学习顺序，并进行调整，看看怎么样看知识最为舒服高效",
+      "canonicalText": "帮我看看学习顺序，并进行调整，看看怎么样看知识最为舒服高效",
+      "images": [],
+      "contentDigest": "ed7b17aefd27bffe53c7e97a533c528e13361ab94b4b810a3d7730b80a86ac35",
+      "providerUserMessageId": "8d49858b-1341-4e53-9c79-d7ce90036ec0"
     }
   ]
 }
