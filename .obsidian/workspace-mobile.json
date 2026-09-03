@@ -169,6 +169,7 @@
   },
   "active": "aa9cd83bf3150013",
   "lastOpenFiles": [
+    "note/mysql笔记/16-DCL数据控制语言.md",
     "note/mysql笔记/15-GROUPBY分组查询.md",
     "note/mysql笔记/14-聚合函数.md",
     "note/mysql笔记/13-LIMIT分页查询.md",
@@ -195,7 +196,6 @@
     "未命名",
     "note/mysql笔记/07-DDL表操作-删除.md",
     "note/mysql笔记/08-DML数据操作.md",
-    "note/mysql笔记/06-DDL表操作-修改.md",
     "note/Java笔记",
     "note/Pasted image 20260903124932.png"
   ]
