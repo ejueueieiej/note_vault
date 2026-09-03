@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/10-ORDERBY排序.md",
+                "file": "mysql笔记/11-LIMIT分页查询.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-ORDERBY排序"
+              "title": "11-LIMIT分页查询"
             }
           }
         ]
@@ -223,6 +223,7 @@
   },
   "active": "86b56ad8e959c45f",
   "lastOpenFiles": [
+    "mysql笔记/10-ORDERBY排序.md",
     "mysql笔记/08-DML数据操作.md",
     "mysql笔记/09-DQL基本查询.md",
     "mysql笔记/00-总览.md.tmp.39480.846aa6661f82",
@@ -235,7 +236,6 @@
     "mysql笔记/12-聚合函数.md.tmp.39480.551297cda75e",
     "mysql笔记/11-LIMIT分页查询.md",
     "mysql笔记/11-LIMIT分页查询.md.tmp.39480.88f3147e881b",
-    "mysql笔记/10-ORDERBY排序.md",
     "mysql笔记/09-DQL基本查询.md.tmp.39480.ad6d6bde39b7",
     "123.md",
     "测试.md",
