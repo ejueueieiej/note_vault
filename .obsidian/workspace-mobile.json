@@ -35,8 +35,7 @@
               "title": "未命名"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -132,7 +131,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "note/Java笔记/未命名.md",
+            "file": "note/mysql笔记/00-总览.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -187,8 +186,19 @@
       "gitsync-portal:打开 GitSync Portal": false
     }
   },
-  "active": "aa9cd83bf3150013",
+  "active": "a349c7279fbd9f04",
   "lastOpenFiles": [
+    "note/mysql笔记/15-DCL数据控制语言.md",
+    "note/mysql笔记/14-GROUPBY分组查询.md",
+    "note/mysql笔记/13-聚合函数.md",
+    "note/mysql笔记/12-LIMIT分页查询.md",
+    "note/mysql笔记/11-ORDERBY排序.md",
+    "note/mysql笔记/10-DQL基本查询.md",
+    "note/mysql笔记/09-DML数据操作.md",
+    "note/mysql笔记/08-约束Constraints.md",
+    "note/Java笔记/02-Java开发流程.md",
+    "note/Java笔记/01-JVM-JRE-JDK三大核心概念.md",
+    "note/Java笔记/00-总览.md",
     "note/mysql笔记/00-总览.md",
     "note/Java笔记/未命名.md",
     "未命名",
@@ -206,7 +216,6 @@
     "note/Java笔记",
     "note/mysql笔记/14-WHERE与HAVING对比.md",
     "note/123.md",
-    "note/测试.md",
     "note/Pasted image 20260903124932.png"
   ]
 }
