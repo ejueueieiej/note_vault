@@ -4,11 +4,21 @@
   "title": "有没有办法在这里分出章节，仅用于实验，不必在意内容",
   "titleGenerationStatus": "failed",
   "createdAt": 1788452110175,
-  "lastActivityAt": 1788452110175,
+  "lastActivityAt": 1788452203615,
   "sessionId": "17f571f5-13bf-4019-9ccf-a0b3169895be",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "17f571f5-13bf-4019-9ccf-a0b3169895be"
   },
-  "linkedContentPath": "实验"
+  "linkedContentPath": "实验",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 485,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 22848,
+    "contextWindow": 1000000,
+    "contextTokens": 23333,
+    "percentage": 2,
+    "contextWindowIsAuthoritative": true
+  }
 }
