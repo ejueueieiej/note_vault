@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788452110172-werv56ut6",
+  "providerId": "claude",
+  "title": "有没有办法在这里分出章节，仅用于实验，不必在意内容",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788452110175,
+  "lastActivityAt": 1788452110175,
+  "sessionId": "17f571f5-13bf-4019-9ccf-a0b3169895be",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "17f571f5-13bf-4019-9ccf-a0b3169895be"
+  },
+  "linkedContentPath": "实验"
+}

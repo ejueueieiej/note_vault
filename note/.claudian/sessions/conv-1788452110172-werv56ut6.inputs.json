@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1788452110172-werv56ut6",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788452110262-ci4g4zg",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1788452110170-cp75eez",
+      "timestamp": 1788452110170,
+      "rawDisplayText": "有没有办法在这里分出章节，仅用于实验，不必在意内容",
+      "canonicalText": "有没有办法在这里分出章节，仅用于实验，不必在意内容",
+      "context": {
+        "linkedContent": {
+          "path": "实验"
+        }
+      },
+      "images": [],
+      "contentDigest": "85187df37f1bc584c5386753a11b6d3eea42e495230500d912623a20f416a440",
+      "providerUserMessageId": "1da10e54-6a81-415a-8ab8-7f7f724684ed"
+    }
+  ]
+}
