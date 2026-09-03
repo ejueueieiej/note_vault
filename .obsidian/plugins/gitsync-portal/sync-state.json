@@ -3,6 +3,7 @@
   "favorites": [],
   "history": [
     "note/mysql笔记/00-总览.md",
+    "note/Java笔记/01-JVM-JRE-JDK三大核心概念.md",
     "note/mysql笔记/04-DDL表操作-查询与创建.md",
     "note/mysql笔记/03-DDL数据库操作.md",
     "note/mysql笔记/01-MySQL基础与启动.md"
