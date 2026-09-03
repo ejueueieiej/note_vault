@@ -32,7 +32,8 @@
       "canonicalText": "第一个试试",
       "images": [],
       "contentDigest": "4aac115024f01abd8dd50e74f7980c7764ddd7c4a58b8db53e2726f272a45746",
-      "providerUserMessageId": "19aaaeb2-f324-4407-8cd8-d0d764e30a17"
+      "providerUserMessageId": "19aaaeb2-f324-4407-8cd8-d0d764e30a17",
+      "providerAssistantMessageId": "0e87a08b-bc3f-4485-b6c7-fafb3de57dc4"
     }
   ]
 }
