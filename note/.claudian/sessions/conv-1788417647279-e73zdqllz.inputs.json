@@ -37,6 +37,20 @@
       "contentDigest": "4b0441e78c5551fa5d6cc6a8bb6c77b575b1502e3d927c989123fc41c2d67477",
       "providerUserMessageId": "6ac9917b-d012-4538-9762-9d7d923a138c",
       "providerAssistantMessageId": "73fae9a4-41e3-4051-a140-1c87eb91d8e9"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788418370225-f8dm172",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1788418370221-qcrlv8g",
+      "timestamp": 1788418370221,
+      "rawDisplayText": "where和having的对比比较简单，精简后并入13中",
+      "canonicalText": "where和having的对比比较简单，精简后并入13中",
+      "images": [],
+      "contentDigest": "8da6142e170e76ab8852d0feebdb66074df7fa648d122c38b5609f3593817943",
+      "providerUserMessageId": "1c9123dc-72b2-4567-98f3-cd16074ba387",
+      "providerAssistantMessageId": "3d73fc08-f13f-46ff-8096-35ec24ac1ed2"
     }
   ]
 }

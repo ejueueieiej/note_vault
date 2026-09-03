@@ -221,8 +221,13 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "86b56ad8e959c45f",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "mysql笔记/00-总览.md.tmp.39480.3dfa0322c3ab",
+    "mysql笔记/00-总览.md.tmp.39480.ffaa5568c9b7",
+    "mysql笔记/00-总览.md.tmp.39480.7ee7ea4d6983",
+    "mysql笔记/12-聚合函数.md.tmp.39480.eb8283c875db",
+    "mysql笔记/13-GROUPBY分组查询.md.tmp.39480.4d50266910bf",
     "mysql笔记/12-聚合函数.md",
     "mysql笔记/11-LIMIT分页查询.md",
     "mysql笔记/10-ORDERBY排序.md",
@@ -236,7 +241,6 @@
     "mysql笔记/13-GROUPBY分组查询.md",
     "mysql笔记/12-聚合函数.md.tmp.39480.551297cda75e",
     "mysql笔记/11-LIMIT分页查询.md.tmp.39480.88f3147e881b",
-    "mysql笔记/09-DQL基本查询.md.tmp.39480.ad6d6bde39b7",
     "123.md",
     "测试.md",
     "Pasted image 20260903124932.png"

@@ -116,14 +116,47 @@ HAVING COUNT(*) > 1;
 ## 注意事项
 
 1. **`SELECT` 的字段有约束**：`GROUP BY` 之后，`SELECT` 中要么是 `GROUP BY` 的字段本身，要么是聚合函数。不能直接放其他字段（MySQL 5.7 之前允许但结果无意义）
-2. **`WHERE` vs `HAVING` 的区别**：`WHERE` 在分组**前**过滤行，`HAVING` 在分组**后**过滤组。`HAVING` 可以用聚合函数，`WHERE` 不行
-3. **可以按多个字段分组**：`GROUP BY dept, age` 表示按部门和年龄的组合分组
-4. **分组后也可以排序**：`GROUP BY ... ORDER BY ...`，但通常不必要，因为 `GROUP BY` 结果已经按分组字段排序
+2. **可以按多个字段分组**：`GROUP BY dept, age` 表示按部门和年龄的组合分组
+3. **分组后也可以排序**：`GROUP BY ... ORDER BY ...`，但通常不必要，因为 `GROUP BY` 结果已经按分组字段排序
 
 ---
 
-> 关联知识点：[聚合函数](12-聚合函数.md)、[WHERE 与 HAVING 对比](14-WHERE与HAVING对比.md)
+## WHERE 与 HAVING 对比
+
+两者都是过滤条件，但**执行时机**不同：
+
+| 对比 | `WHERE` | `HAVING` |
+|------|---------|----------|
+| 执行时机 | 分组**前** | 分组**后** |
+| 过滤对象 | 原始的**行** | 聚合后的**组** |
+| 聚合函数 | **不能**用 | **能**用 |
+| 性能 | 更快（提前过滤） | 较晚执行 |
+
+**核心原则**：能用 `WHERE` 就用 `WHERE`（提前过滤，性能更好）；条件涉及聚合函数时才用 `HAVING`。
+
+错误示例 — `WHERE` 中不能用聚合函数：
+
+```sql
+-- 报错！Invalid use of group function
+SELECT dept, COUNT(*) FROM employee WHERE COUNT(*) > 1 GROUP BY dept;
+```
+
+正确写法 — 聚合条件放 `HAVING`：
+
+```sql
+SELECT dept, COUNT(*) FROM employee GROUP BY dept HAVING COUNT(*) > 1;
+```
+
+SQL 完整执行顺序回顾：
+
+```
+FROM → WHERE（分组前过滤行） → GROUP BY → 聚合计算 → HAVING（分组后过滤组） → SELECT → ORDER BY → LIMIT
+```
 
 ---
 
-**上一张**：[聚合函数](12-聚合函数.md) | **下一张**：[WHERE 与 HAVING 对比](14-WHERE与HAVING对比.md)
+> 关联知识点：[聚合函数](12-聚合函数.md)
+
+---
+
+**上一张**：[聚合函数](12-聚合函数.md) | **下一张**：无

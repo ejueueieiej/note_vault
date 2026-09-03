@@ -4,7 +4,7 @@
   "title": "/teaching-note-generator",
   "titleGenerationStatus": "failed",
   "createdAt": 1788417647285,
-  "lastActivityAt": 1788417949779,
+  "lastActivityAt": 1788418436684,
   "sessionId": "e3d111db-9fba-4870-a1c9-672e812bae91",
   "selectedModel": "opus",
   "providerState": {
@@ -13,11 +13,11 @@
   "linkedContentPath": "mysql笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 1963,
+    "inputTokens": 248,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 44352,
+    "cacheReadInputTokens": 50560,
     "contextWindow": 1000000,
-    "contextTokens": 46315,
+    "contextTokens": 50808,
     "percentage": 5,
     "contextWindowIsAuthoritative": true
   }
