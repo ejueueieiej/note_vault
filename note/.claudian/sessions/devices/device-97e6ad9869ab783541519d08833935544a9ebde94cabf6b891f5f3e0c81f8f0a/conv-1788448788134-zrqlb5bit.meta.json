@@ -1,0 +1,23 @@
+{
+  "id": "conv-1788448788134-zrqlb5bit",
+  "providerId": "claude",
+  "title": "9月3日 23:19",
+  "createdAt": 1788448788158,
+  "lastActivityAt": 1788448838042,
+  "sessionId": "5fe981a7-9758-45dd-b1d8-e35953779af7",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "5fe981a7-9758-45dd-b1d8-e35953779af7"
+  },
+  "linkedContentPath": "Java笔记",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 540,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 25600,
+    "contextWindow": 1000000,
+    "contextTokens": 26140,
+    "percentage": 3,
+    "contextWindowIsAuthoritative": true
+  }
+}
