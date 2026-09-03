@@ -224,8 +224,15 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "实验/02-第二章/2.2.md",
+    "实验/02-第二章/2.1.md",
+    "实验/02-第二章",
+    "实验/01-第一章/1.3.md",
+    "实验/01-第一章/1.2.md",
+    "实验/01-第一章/1.1.md",
+    "实验/01-第一章",
     "实验/1.1.md",
     "实验/第二章/2.2.md",
     "实验/第二章/2.1.md",
@@ -252,16 +259,9 @@
     "mysql笔记/16-函数.md.tmp.3436.02bc7ed50a9c",
     "mysql笔记/13-聚合函数.md.tmp.3436.032afb59cd0c",
     "mysql笔记/10-DQL基本查询.md.tmp.3436.314f00ab74b8",
-    "mysql笔记/09-DML数据操作.md.tmp.3436.8640a78f96d8",
-    "mysql笔记/07-DDL表操作-删除.md.tmp.3436.10b3c8602caf",
     "mysql笔记/13-聚合函数.md",
     "mysql笔记/12-LIMIT分页查询.md",
     "mysql笔记/11-ORDERBY排序.md",
-    "mysql笔记/10-DQL基本查询.md",
-    "mysql笔记/15-函数.md",
-    "mysql笔记/14-DCL数据控制语言.md",
-    "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
-    "Java笔记/00-总览.md",
     "Pasted image 20260903124932.png"
   ]
 }

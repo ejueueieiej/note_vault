@@ -48,6 +48,20 @@
       "contentDigest": "0113c28d3e832b78a81a2b179eeea47a8449c197ffaf716d11358b1ab0f27774",
       "providerUserMessageId": "5d371e14-997f-4234-87ac-61e0606be1e0",
       "providerAssistantMessageId": "b6305bcc-219e-4e6f-9116-53148ceab83e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788452442543-i6uv0dp",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1788452442539-09gm4zt",
+      "timestamp": 1788452442539,
+      "rawDisplayText": "呃，可是第一章怎么在第二章下面",
+      "canonicalText": "呃，可是第一章怎么在第二章下面",
+      "images": [],
+      "contentDigest": "8de224b233fb3c2f8a34904a8a1c6fc4b4f382a99fd94f8af6489e0366325c81",
+      "providerUserMessageId": "e1570a38-5849-4c32-9abf-7abb2f5fe597",
+      "providerAssistantMessageId": "a6dfa154-374b-4382-9226-ba577cd6d784"
     }
   ]
 }
