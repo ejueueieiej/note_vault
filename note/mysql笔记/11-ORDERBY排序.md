@@ -110,4 +110,4 @@ SELECT * FROM employee ORDER BY dept ASC, salary DESC;
 
 ---
 
-**上一张**：[DQL基本查询](09-DQL基本查询.md) | **下一张**：[LIMIT 分页查询](11-LIMIT分页查询.md)
+**上一张**：[DQL基本查询](10-DQL基本查询.md) | **下一张**：[LIMIT 分页查询](12-LIMIT分页查询.md)

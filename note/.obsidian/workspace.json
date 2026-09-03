@@ -227,6 +227,8 @@
   },
   "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "mysql笔记/10-DQL基本查询.md.tmp.3436.314f00ab74b8",
+    "mysql笔记/09-DML数据操作.md.tmp.3436.8640a78f96d8",
     "mysql笔记/07-DDL表操作-删除.md.tmp.3436.10b3c8602caf",
     "mysql笔记/00-总览.md.tmp.3436.a7f8d272c389",
     "mysql笔记/14-GROUPBY分组查询.md",
@@ -251,9 +253,7 @@
     "Java笔记/未命名.md",
     "Java笔记/02-Java开发流程.md",
     "notes-output/02-Java开发流程.md.tmp.15164.6ca06cca8228",
-    "notes-output",
     "mysql笔记/00-总览.md",
-    "Java笔记/未命名.md.tmp.15164.3bd42503dba8",
     "mysql笔记/13-GROUPBY分组查询.md",
     "mysql笔记/12-聚合函数.md",
     "mysql笔记/11-LIMIT分页查询.md",

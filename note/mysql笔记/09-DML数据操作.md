@@ -169,4 +169,4 @@ DELETE FROM student;
 
 ---
 
-**上一张**：[DDL表操作-删除](07-DDL表操作-删除.md) | **下一张**：[DQL基本查询](09-DQL基本查询.md)
+**上一张**：[约束Constraints](08-约束Constraints.md) | **下一张**：[DQL基本查询](10-DQL基本查询.md)
