@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788449376595-z3beo9a3m",
+  "providerId": "claude",
+  "title": "/teaching-note-generator  在mysql笔记文件夹中按序整理，图片顺序可能是...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788449376665,
+  "lastActivityAt": 1788449376665,
+  "sessionId": "65c23e31-b4ec-4f02-8f24-06abc60c70cc",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "65c23e31-b4ec-4f02-8f24-06abc60c70cc"
+  },
+  "linkedContentPath": "mysql笔记"
+}
