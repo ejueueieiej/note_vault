@@ -2,6 +2,9 @@
   "version": 1,
   "favorites": [],
   "history": [
+    "note/mysql笔记/07-DDL表操作-删除.md",
+    "note/mysql笔记/08-DML数据操作.md",
+    "note/mysql笔记/06-DDL表操作-修改.md",
     "note/mysql笔记/04-DDL表操作-查询与创建.md",
     "note/mysql笔记/03-DDL数据库操作.md",
     "note/mysql笔记/13-GROUPBY分组查询.md",
