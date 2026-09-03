@@ -11,14 +11,10 @@
             "id": "86b56ad8e959c45f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "123.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "123"
+              "title": "新标签页"
             }
           }
         ]
@@ -222,7 +218,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "aace8dd3a3f5b209",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
     "123.md",
     "测试.md",
