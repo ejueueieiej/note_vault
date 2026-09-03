@@ -2,8 +2,8 @@
   "version": 1,
   "favorites": [],
   "history": [
+    "note/mysql笔记/00-总览.md",
     "note/mysql笔记/13-GROUPBY分组查询.md",
-    "note/mysql笔记/12-聚合函数.md",
-    "note/mysql笔记/00-总览.md"
+    "note/mysql笔记/12-聚合函数.md"
   ]
 }

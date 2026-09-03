@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "note/mysql笔记/13-GROUPBY分组查询.md",
+                "file": "note/mysql笔记/00-总览.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "13-GROUPBY分组查询"
+              "title": "00-总览"
             }
           }
         ]
@@ -174,8 +174,8 @@
   },
   "active": "a349c7279fbd9f04",
   "lastOpenFiles": [
-    "note/mysql笔记/14-WHERE与HAVING对比.md",
     "note/mysql笔记/13-GROUPBY分组查询.md",
+    "note/mysql笔记/14-WHERE与HAVING对比.md",
     "note/mysql笔记/12-聚合函数.md",
     "note/mysql笔记/00-总览.md",
     "note/mysql笔记/11-LIMIT分页查询.md",
