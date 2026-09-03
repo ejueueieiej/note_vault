@@ -51,7 +51,8 @@
         }
       ],
       "contentDigest": "2ed828ea92a5df35159e724c0513d852473a0840d4d3c0888291b2d2155d1dd4",
-      "providerUserMessageId": "6dc8cff8-1f7c-4d33-92dd-9efd46073292"
+      "providerUserMessageId": "6dc8cff8-1f7c-4d33-92dd-9efd46073292",
+      "providerAssistantMessageId": "8b755445-4043-4a0e-9ecc-7f0418332b8f"
     }
   ]
 }
