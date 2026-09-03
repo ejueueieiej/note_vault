@@ -11,14 +11,10 @@
             "id": "a349c7279fbd9f04",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "note/123.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "123"
+              "title": "新标签页"
             }
           }
         ]
@@ -117,7 +113,6 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "note/123.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
