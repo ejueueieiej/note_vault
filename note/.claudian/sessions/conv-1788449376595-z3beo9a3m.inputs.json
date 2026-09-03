@@ -65,7 +65,8 @@
       "canonicalText": "帮我看看学习顺序，并进行调整，看看怎么样看知识最为舒服高效",
       "images": [],
       "contentDigest": "ed7b17aefd27bffe53c7e97a533c528e13361ab94b4b810a3d7730b80a86ac35",
-      "providerUserMessageId": "8d49858b-1341-4e53-9c79-d7ce90036ec0"
+      "providerUserMessageId": "8d49858b-1341-4e53-9c79-d7ce90036ec0",
+      "providerAssistantMessageId": "04584285-6fc9-4ba3-b7b0-c425cf3bb824"
     }
   ]
 }

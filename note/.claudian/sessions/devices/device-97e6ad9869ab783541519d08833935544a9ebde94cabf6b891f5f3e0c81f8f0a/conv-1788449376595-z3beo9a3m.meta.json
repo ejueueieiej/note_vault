@@ -4,7 +4,7 @@
   "title": "/teaching-note-generator  在mysql笔记文件夹中按序整理，图片顺序可能是...",
   "titleGenerationStatus": "failed",
   "createdAt": 1788449376665,
-  "lastActivityAt": 1788452609761,
+  "lastActivityAt": 1788453045041,
   "sessionId": "65c23e31-b4ec-4f02-8f24-06abc60c70cc",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "mysql笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 464,
+    "inputTokens": 281,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 73408,
+    "cacheReadInputTokens": 87936,
     "contextWindow": 1000000,
-    "contextTokens": 73872,
-    "percentage": 7,
+    "contextTokens": 88217,
+    "percentage": 9,
     "contextWindowIsAuthoritative": true
   }
 }
