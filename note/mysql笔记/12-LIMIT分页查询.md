@@ -104,4 +104,4 @@ SELECT * FROM employee LIMIT 2, 2;
 
 ---
 
-**上一张**：[ORDER BY 排序](10-ORDERBY排序.md) | **下一张**：[聚合函数](12-聚合函数.md)
+**上一张**：[ORDER BY 排序](11-ORDERBY排序.md) | **下一张**：[聚合函数](13-聚合函数.md)
