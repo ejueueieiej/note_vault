@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
+                "file": "Java笔记/02-Java开发流程.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01-JVM-JRE-JDK三大核心概念"
+              "title": "02-Java开发流程"
             }
           }
         ]
@@ -192,9 +192,14 @@
                     {
                       "tabId": "tab-1788448764506-hu1yf4g",
                       "conversationId": "conv-1788448788134-zrqlb5bit"
+                    },
+                    {
+                      "tabId": "tab-1788449229411-r5ld51v",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1788448764506-hu1yf4g"
+                  "activeTabId": "tab-1788449229411-r5ld51v"
                 }
               },
               "icon": "bot",
@@ -206,8 +211,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 509.1666259765625,
-    "collapsed": true
+    "width": 509.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,13 +226,13 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "86b56ad8e959c45f",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
     "Java笔记/00-总览.md",
     "Java笔记/未命名.md",
     "Java笔记/02-Java开发流程.md",
     "notes-output/02-Java开发流程.md.tmp.15164.6ca06cca8228",
-    "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
     "notes-output",
     "mysql笔记/00-总览.md",
     "Java笔记/未命名.md.tmp.15164.3bd42503dba8",
