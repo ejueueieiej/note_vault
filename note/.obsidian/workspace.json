@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/10-函数.md",
+                "file": "mysql笔记/00-总览.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-函数"
+              "title": "00-总览"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "mysql笔记/10-函数.md",
+                "file": "mysql笔记/00-总览.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -227,6 +227,10 @@
   },
   "active": "5a599fbbda7bb889",
   "lastOpenFiles": [
+    "mysql笔记/11-DQL基本查询.md",
+    "mysql笔记/09-DML数据操作.md",
+    "mysql笔记/06-约束Constraints.md",
+    "mysql笔记/10-函数.md",
     "mysql笔记/00-总览.md",
     "mysql笔记/00-总览.md.tmp.3436.318f0cf6c397",
     "mysql笔记/16-DCL数据控制语言.md.tmp.3436.43c5187fcec4",
@@ -241,11 +245,8 @@
     "mysql笔记/14-聚合函数.md",
     "mysql笔记/13-LIMIT分页查询.md",
     "mysql笔记/12-ORDERBY排序.md",
-    "mysql笔记/11-DQL基本查询.md",
-    "mysql笔记/10-函数.md",
     "mysql笔记/08-DDL表操作-删除.md",
     "mysql笔记/07-DDL表操作-修改.md",
-    "mysql笔记/06-约束Constraints.md",
     "mysql笔记/16-DCL数据控制语言.md.bak",
     "mysql笔记/15-GROUPBY分组查询.md.bak",
     "实验/02-第二章/2.2.md",
