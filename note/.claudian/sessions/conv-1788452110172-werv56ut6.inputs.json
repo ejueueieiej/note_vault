@@ -34,6 +34,19 @@
       "contentDigest": "4aac115024f01abd8dd50e74f7980c7764ddd7c4a58b8db53e2726f272a45746",
       "providerUserMessageId": "19aaaeb2-f324-4407-8cd8-d0d764e30a17",
       "providerAssistantMessageId": "0e87a08b-bc3f-4485-b6c7-fafb3de57dc4"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788452355611-j7nn9c6",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1788452355608-hway1vl",
+      "timestamp": 1788452355608,
+      "rawDisplayText": "唉，你没明白我的意思，我想在左边的文件列表显示大纲的效果，1.1为正常笔记内容",
+      "canonicalText": "唉，你没明白我的意思，我想在左边的文件列表显示大纲的效果，1.1为正常笔记内容",
+      "images": [],
+      "contentDigest": "0113c28d3e832b78a81a2b179eeea47a8449c197ffaf716d11358b1ab0f27774",
+      "providerUserMessageId": "5d371e14-997f-4234-87ac-61e0606be1e0"
     }
   ]
 }
