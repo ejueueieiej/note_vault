@@ -227,6 +227,7 @@
   },
   "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "mysql笔记/09-DML数据操作.md.tmp.3436.466dd48468d7",
     "mysql笔记/16-DCL数据控制语言.md",
     "mysql笔记/15-GROUPBY分组查询.md",
     "mysql笔记/14-聚合函数.md",
@@ -262,7 +263,6 @@
     "mysql笔记/00-总览.md",
     "mysql笔记/02-SQL语句分类.md",
     "实验/2.2.md",
-    "实验/2.1.md",
     "Pasted image 20260903124932.png"
   ]
 }

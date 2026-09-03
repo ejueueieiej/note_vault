@@ -98,4 +98,4 @@ ALTER TABLE student RENAME TO stu;
 
 ---
 
-**上一张**：[MySQL数据类型](05-MySQL数据类型.md) | **下一张**：[DDL表操作-删除](07-DDL表操作-删除.md)
+**上一张**：[约束Constraints](06-约束Constraints.md) | **下一张**：[DDL表操作-删除](08-DDL表操作-删除.md)
