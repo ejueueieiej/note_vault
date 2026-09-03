@@ -46,7 +46,8 @@
       "canonicalText": "唉，你没明白我的意思，我想在左边的文件列表显示大纲的效果，1.1为正常笔记内容",
       "images": [],
       "contentDigest": "0113c28d3e832b78a81a2b179eeea47a8449c197ffaf716d11358b1ab0f27774",
-      "providerUserMessageId": "5d371e14-997f-4234-87ac-61e0606be1e0"
+      "providerUserMessageId": "5d371e14-997f-4234-87ac-61e0606be1e0",
+      "providerAssistantMessageId": "b6305bcc-219e-4e6f-9116-53148ceab83e"
     }
   ]
 }
