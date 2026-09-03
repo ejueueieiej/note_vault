@@ -129,4 +129,4 @@ SELECT DISTINCT dept FROM employee;
 
 ---
 
-**上一张**：[DML数据操作](09-DML数据操作.md) | **下一张**：[ORDER BY 排序](11-ORDERBY排序.md)
+**上一张**：[函数](10-函数.md) | **下一张**：[ORDER BY 排序](12-ORDERBY排序.md)
