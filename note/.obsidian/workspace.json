@@ -225,7 +225,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 479.1666259765625
+    "width": 585.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -240,7 +240,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "7fb7ff6528723651",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "mysql笔记/00-总览.md",
     "Java笔记/未命名.md.tmp.15164.3bd42503dba8",
