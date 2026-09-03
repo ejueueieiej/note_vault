@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/08-约束Constraints.md",
+                "file": "mysql笔记/15-DCL数据控制语言.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "08-约束Constraints"
+              "title": "15-DCL数据控制语言"
             }
           }
         ]
@@ -228,6 +228,7 @@
   },
   "active": "86b56ad8e959c45f",
   "lastOpenFiles": [
+    "mysql笔记/14-GROUPBY分组查询.md",
     "mysql笔记/09-DML数据操作.md",
     "mysql笔记/08-约束Constraints.md",
     "Java笔记/02-Java开发流程.md",
@@ -238,7 +239,6 @@
     "mysql笔记/09-DML数据操作.md.tmp.3436.8640a78f96d8",
     "mysql笔记/07-DDL表操作-删除.md.tmp.3436.10b3c8602caf",
     "mysql笔记/00-总览.md.tmp.3436.a7f8d272c389",
-    "mysql笔记/14-GROUPBY分组查询.md",
     "mysql笔记/14-GROUPBY分组查询.md.tmp.3436.113fa6543dbd",
     "mysql笔记/16-函数.md",
     "mysql笔记/15-DCL数据控制语言.md",
