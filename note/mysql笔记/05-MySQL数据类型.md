@@ -120,4 +120,4 @@ create_time DATETIME   -- 需要精确到秒的时间戳
 
 ---
 
-**上一张**：[DDL表操作-查询与创建](04-DDL表操作-查询与创建.md) | **下一张**：[DDL表操作-修改](06-DDL表操作-修改.md)
+**上一张**：[DDL表操作-查询与创建](04-DDL表操作-查询与创建.md) | **下一张**：[约束Constraints](06-约束Constraints.md)
