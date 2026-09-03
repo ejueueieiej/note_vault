@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/16-函数.md",
-                "mode": "preview",
+                "file": "实验/未命名.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "16-函数"
+              "title": "未命名"
             }
           }
         ]
@@ -196,9 +196,14 @@
                     {
                       "tabId": "tab-1788449229411-r5ld51v",
                       "conversationId": "conv-1788449376595-z3beo9a3m"
+                    },
+                    {
+                      "tabId": "tab-1788452039386-w57l91d",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1788449229411-r5ld51v"
+                  "activeTabId": "tab-1788452039386-w57l91d"
                 }
               },
               "icon": "bot",
@@ -210,8 +215,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 509.1666259765625,
-    "collapsed": true
+    "width": 509.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -226,8 +230,15 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "86b56ad8e959c45f",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "实验/1.3.md",
+    "实验/未命名.md",
+    "实验/2.1.md",
+    "实验/1.2.md",
+    "实验/1.1.md",
+    "mysql笔记/16-函数.md",
+    "实验",
     "mysql笔记/15-DCL数据控制语言.md",
     "mysql笔记/14-GROUPBY分组查询.md",
     "mysql笔记/09-DML数据操作.md",
@@ -241,9 +252,7 @@
     "mysql笔记/07-DDL表操作-删除.md.tmp.3436.10b3c8602caf",
     "mysql笔记/00-总览.md.tmp.3436.a7f8d272c389",
     "mysql笔记/14-GROUPBY分组查询.md.tmp.3436.113fa6543dbd",
-    "mysql笔记/16-函数.md",
     "mysql笔记/14-GROUPBY分组查询.md.bak",
-    "mysql笔记/08-约束Constraints.md.tmp.3436.9ca3b5a76ae0",
     "mysql笔记/13-聚合函数.md",
     "mysql笔记/12-LIMIT分页查询.md",
     "mysql笔记/11-ORDERBY排序.md",
@@ -259,10 +268,6 @@
     "mysql笔记/11-LIMIT分页查询.md",
     "mysql笔记/10-ORDERBY排序.md",
     "mysql笔记/08-DML数据操作.md",
-    "mysql笔记/09-DQL基本查询.md",
-    "mysql笔记/14-WHERE与HAVING对比.md",
-    "123.md",
-    "测试.md",
     "Pasted image 20260903124932.png"
   ]
 }
