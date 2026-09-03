@@ -2,10 +2,10 @@
   "version": 1,
   "favorites": [],
   "history": [
+    "note/mysql笔记/12-聚合函数.md",
     "note/mysql笔记/11-LIMIT分页查询.md",
     "note/mysql笔记/13-GROUPBY分组查询.md",
     "note/mysql笔记/10-ORDERBY排序.md",
-    "note/mysql笔记/12-聚合函数.md",
     "note/mysql笔记/01-MySQL基础与启动.md",
     "note/mysql笔记/00-总览.md"
   ]
