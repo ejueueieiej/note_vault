@@ -2,6 +2,7 @@
   "version": 1,
   "favorites": [],
   "history": [
+    "note/mysql笔记/09-DQL基本查询.md",
     "note/mysql笔记/12-聚合函数.md",
     "note/mysql笔记/11-LIMIT分页查询.md",
     "note/mysql笔记/13-GROUPBY分组查询.md",
