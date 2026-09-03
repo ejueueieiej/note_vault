@@ -105,7 +105,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "7e4d4a4cb0af483a",
@@ -172,7 +172,7 @@
       "gitsync-portal:打开 GitSync Portal": false
     }
   },
-  "active": "aa9cd83bf3150013",
+  "active": "4cbd18ecc2432b21",
   "lastOpenFiles": [
     "note/mysql笔记/08-DML数据操作.md",
     "note/mysql笔记/06-DDL表操作-修改.md",
