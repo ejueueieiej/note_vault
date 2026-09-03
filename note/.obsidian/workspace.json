@@ -196,13 +196,9 @@
                     {
                       "tabId": "tab-1788449229411-r5ld51v",
                       "conversationId": "conv-1788449376595-z3beo9a3m"
-                    },
-                    {
-                      "tabId": "tab-1788452039386-w57l91d",
-                      "conversationId": "conv-1788452110172-werv56ut6"
                     }
                   ],
-                  "activeTabId": "tab-1788452039386-w57l91d"
+                  "activeTabId": "tab-1788449229411-r5ld51v"
                 }
               },
               "icon": "bot",
@@ -210,7 +206,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -229,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "实验/02-第二章/2.2.md",
     "实验/02-第二章/2.1.md",
