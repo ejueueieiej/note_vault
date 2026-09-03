@@ -227,6 +227,10 @@
   },
   "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "mysql笔记/16-函数.md",
+    "mysql笔记/15-DCL数据控制语言.md",
+    "mysql笔记/14-GROUPBY分组查询.md.bak",
+    "mysql笔记/09-DML数据操作.md",
     "mysql笔记/08-约束Constraints.md",
     "mysql笔记/08-约束Constraints.md.tmp.3436.9ca3b5a76ae0",
     "mysql笔记/14-GROUPBY分组查询.md",
@@ -250,7 +254,6 @@
     "Java笔记",
     "未命名",
     "mysql笔记/13-GROUPBY分组查询.md",
-    "mysql笔记/00-总览.md.tmp.39480.3dfa0322c3ab",
     "mysql笔记/12-聚合函数.md",
     "mysql笔记/11-LIMIT分页查询.md",
     "mysql笔记/10-ORDERBY排序.md",
