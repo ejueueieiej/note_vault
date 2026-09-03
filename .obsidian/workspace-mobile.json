@@ -188,6 +188,7 @@
   },
   "active": "a349c7279fbd9f04",
   "lastOpenFiles": [
+    "note/mysql笔记/16-函数.md",
     "note/mysql笔记/15-DCL数据控制语言.md",
     "note/mysql笔记/14-GROUPBY分组查询.md",
     "note/mysql笔记/13-聚合函数.md",
@@ -215,7 +216,6 @@
     "note/mysql笔记/01-MySQL基础与启动.md",
     "note/Java笔记",
     "note/mysql笔记/14-WHERE与HAVING对比.md",
-    "note/123.md",
     "note/Pasted image 20260903124932.png"
   ]
 }
