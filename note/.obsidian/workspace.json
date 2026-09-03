@@ -227,6 +227,9 @@
   },
   "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "mysql笔记/15-函数.md",
+    "mysql笔记/15-函数.md.tmp.3436.d7c8605c5a80",
+    "mysql笔记/14-DCL数据控制语言.md",
     "mysql笔记/08-约束Constraints.md",
     "mysql笔记/08-约束Constraints.md.tmp.3436.b704b2f3aba5",
     "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
@@ -243,7 +246,6 @@
     "mysql笔记/00-总览.md.tmp.39480.3dfa0322c3ab",
     "mysql笔记/00-总览.md.tmp.39480.ffaa5568c9b7",
     "mysql笔记/00-总览.md.tmp.39480.7ee7ea4d6983",
-    "mysql笔记/12-聚合函数.md.tmp.39480.eb8283c875db",
     "mysql笔记/12-聚合函数.md",
     "mysql笔记/11-LIMIT分页查询.md",
     "mysql笔记/10-ORDERBY排序.md",
