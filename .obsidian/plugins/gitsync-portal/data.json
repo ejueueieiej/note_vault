@@ -5,7 +5,7 @@
   "openDashboardOnStartup": false,
   "fontSize": 17,
   "lineHeight": 1.7,
-  "contentWidth": 900,
+  "contentWidth": 700,
   "paragraphSpacing": 1,
   "dashboardScrollTop": 0,
   "quizProgress": {},
@@ -19,6 +19,6 @@
   "syncMaxFileSizeMb": 50,
   "syncOnStartup": true,
   "syncOnSave": true,
-  "syncPeriodically": false,
+  "syncPeriodically": true,
   "syncIntervalMinutes": 5
 }
