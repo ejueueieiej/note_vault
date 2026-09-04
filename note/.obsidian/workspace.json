@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "javawab网页开发/02-CSS引入与选择器.md",
+                "file": "javawab网页开发/03-视频标签.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02-CSS引入与选择器"
+              "title": "03-视频标签"
             }
           }
         ]
@@ -224,10 +224,12 @@
   },
   "active": "bde5bc7f1404f9cd",
   "lastOpenFiles": [
+    "javawab网页开发/00-总览.md",
+    "javawab网页开发/00-总览.md.tmp.25560.cd8d7ad66fab",
+    "javawab网页开发/02-CSS引入与选择器.md",
     "javawab网页开发/01-HTML基础.md",
     "Java笔记/02-Java开发流程.md",
     "javawab网页开发/03-视频标签.md",
-    "javawab网页开发/02-CSS引入与选择器.md",
     "javawab网页开发/02-CSS引入与选择器.md.tmp.25560.4dd4ed7213f1",
     "javawab网页开发/01-HTML基础.md.tmp.25560.7efeff71dbfb",
     "javawab网页开发",
@@ -247,7 +249,6 @@
     "大学物理课堂笔记/第1章-质点运动学",
     "计算机网络课堂笔记/03-互联网的组成.md.tmp.39192.5bab73385c8e",
     "计算机网络课堂笔记/02-互联网发展历程.md.tmp.39192.eb627d59e97c",
-    "计算机网络课堂笔记/01-网络的网络.md.tmp.39192.4a25146c95a1",
     "概率论笔记/第1章-随机事件及其概率/01-古典概型.md",
     "概率论笔记/第1章-随机事件及其概率/03-条件概率与乘法公式.md",
     "概率论笔记/第1章-随机事件及其概率/02-概率的定义.md",
@@ -259,7 +260,6 @@
     "概率论课堂笔记/00-总览.md",
     "未命名.md",
     "mysql笔记/11-DQL基本查询.md",
-    "mysql笔记/09-DML数据操作.md",
     "Pasted image 20260903124932.png"
   ]
 }
