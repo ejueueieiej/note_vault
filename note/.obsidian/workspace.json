@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java笔记/02-Java开发流程.md",
+                "file": "javawab网页开发/01-HTML基础.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02-Java开发流程"
+              "title": "01-HTML基础"
             }
           }
         ]
@@ -222,8 +222,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "bde5bc7f1404f9cd",
   "lastOpenFiles": [
+    "Java笔记/02-Java开发流程.md",
     "javawab网页开发/03-视频标签.md",
     "javawab网页开发/02-CSS引入与选择器.md",
     "javawab网页开发/02-CSS引入与选择器.md.tmp.25560.4dd4ed7213f1",
@@ -259,7 +260,6 @@
     "未命名.md",
     "mysql笔记/11-DQL基本查询.md",
     "mysql笔记/09-DML数据操作.md",
-    "mysql笔记/06-约束Constraints.md",
     "Pasted image 20260903124932.png"
   ]
 }
