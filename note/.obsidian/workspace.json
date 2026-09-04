@@ -195,11 +195,10 @@
                     },
                     {
                       "tabId": "tab-1788526819515-xvuci9q",
-                      "conversationId": null,
-                      "draftModel": "opus"
+                      "conversationId": "conv-1788526898321-mhhv8xku7"
                     }
                   ],
-                  "activeTabId": "tab-1788526819515-xvuci9q"
+                  "activeTabId": "tab-1788526686538-he1qk2r"
                 }
               },
               "icon": "bot",
@@ -228,6 +227,7 @@
   },
   "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "概率论课堂笔记/00-总览.md",
     "大学物理课堂笔记",
     "计算机网络课堂笔记",
     "概率论课堂笔记",
@@ -244,7 +244,6 @@
     "mysql笔记/12-ORDERBY排序.md.tmp.3436.83946a40ef1e",
     "mysql笔记/11-DQL基本查询.md.tmp.3436.8a71b600f288",
     "mysql笔记/10-函数.md.tmp.3436.75e8eca5dfc5",
-    "mysql笔记/09-DML数据操作.md.tmp.3436.466dd48468d7",
     "mysql笔记/16-DCL数据控制语言.md",
     "mysql笔记/15-GROUPBY分组查询.md",
     "mysql笔记/14-聚合函数.md",

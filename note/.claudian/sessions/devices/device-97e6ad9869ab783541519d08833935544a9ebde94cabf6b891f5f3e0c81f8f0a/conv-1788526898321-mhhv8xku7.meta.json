@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788526898321-mhhv8xku7",
+  "providerId": "claude",
+  "title": "/teaching-note-generator 在大学物理课堂笔记文件夹下下生成笔记",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788526898326,
+  "lastActivityAt": 1788526898326,
+  "sessionId": "c2067c0f-3e3f-4983-a4e3-2f910ae591d6",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "c2067c0f-3e3f-4983-a4e3-2f910ae591d6"
+  },
+  "linkedContentPath": "大学物理课堂笔记"
+}
