@@ -222,8 +222,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "bde5bc7f1404f9cd",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "javawab网页开发",
     "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
     "大学物理课堂笔记/第1章-质点运动学/03-加速度.md",
     "大学物理课堂笔记/第1章-质点运动学/02-速度与速率.md",
@@ -259,7 +260,6 @@
     "mysql笔记/06-约束Constraints.md",
     "mysql笔记/10-函数.md",
     "mysql笔记/16-DCL数据控制语言.md",
-    "mysql笔记/15-GROUPBY分组查询.md",
     "Pasted image 20260903124932.png"
   ]
 }
