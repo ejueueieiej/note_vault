@@ -172,8 +172,11 @@
       "gitsync-portal:打开 GitSync Portal": false
     }
   },
-  "active": "aa9cd83bf3150013",
+  "active": "38c5d98ea47819f3",
   "lastOpenFiles": [
+    "note/javawab网页开发/01-HTML基础.md",
+    "note/javawab网页开发/00-总览.md",
+    "note/javawab网页开发",
     "常用ai术语",
     "note/计算机网络课堂笔记/第1章-概述/03-互联网的组成.md",
     "note/计算机网络课堂笔记/第1章-概述/02-互联网发展历程.md",
@@ -205,7 +208,6 @@
     "note/mysql笔记/12-ORDERBY排序.md",
     "note/mysql笔记/10-函数.md",
     "note/mysql笔记/08-DDL表操作-删除.md",
-    "note/mysql笔记/07-DDL表操作-修改.md",
     "未命名",
     "note/Java笔记",
     "note/Pasted image 20260903124932.png"
