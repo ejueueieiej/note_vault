@@ -11,14 +11,10 @@
             "id": "5a599fbbda7bb889",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "大学物理课堂笔记/01-磁通量与感应电动势.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "01-磁通量与感应电动势"
+              "title": "新标签页"
             }
           }
         ]
@@ -221,7 +217,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "2e0d46e43a3befe6",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
     "大学物理课堂笔记/02-法拉第电磁感应定律.md",
     "大学物理课堂笔记/00-电磁感应总览.md",
