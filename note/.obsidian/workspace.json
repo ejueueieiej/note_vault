@@ -196,9 +196,14 @@
                     {
                       "tabId": "tab-1788449229411-r5ld51v",
                       "conversationId": "conv-1788449376595-z3beo9a3m"
+                    },
+                    {
+                      "tabId": "tab-1788526686538-he1qk2r",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1788449229411-r5ld51v"
+                  "activeTabId": "tab-1788526686538-he1qk2r"
                 }
               },
               "icon": "bot",
@@ -206,7 +211,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -225,7 +230,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "概率论课堂笔记",
     "未命名.md",
