@@ -1,0 +1,22 @@
+{
+    "workbench.colorCustomizations": {
+        "sideBar.background": "default",
+        "sideBar.dropBackground": "default",
+        "sideBarSectionHeader.background": "default",
+        "sideBarSectionHeader.border": "default",
+        "sideBarSectionHeader.foreground": "#ffffffdd",
+        "sideBarStickyScroll.background": "default",
+        "sideBar.foreground": "#ffffff",
+        "activityBar.background": "#0b0b0b",
+        "titleBar.activeBackground": "#0c0c0c",
+        "titleBar.activeForeground": "#FFFBFB",
+        "titleBar.inactiveBackground": "#000000",
+        "titleBar.inactiveForeground": "#FFFBFB",
+        "statusBar.background": "#000000",
+        "statusBar.foreground": "#FFFBFB",
+        "statusBar.debuggingBackground": "#610606",
+        "statusBar.debuggingForeground": "#FFFBFB",
+        "statusBar.noFolderBackground": "#610606",
+        "statusBar.noFolderForeground": "#FFFBFB"
+    }
+}
