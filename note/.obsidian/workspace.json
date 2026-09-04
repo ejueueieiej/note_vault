@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/00-总览.md",
+                "file": "大学物理课堂笔记/01-磁通量与感应电动势.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-总览"
+              "title": "01-磁通量与感应电动势"
             }
           }
         ]
@@ -192,10 +192,6 @@
                     {
                       "tabId": "tab-1788526686538-he1qk2r",
                       "conversationId": "conv-1788526745295-50k9n5oby"
-                    },
-                    {
-                      "tabId": "tab-1788526819515-xvuci9q",
-                      "conversationId": "conv-1788526898321-mhhv8xku7"
                     }
                   ],
                   "activeTabId": "tab-1788526686538-he1qk2r"
@@ -227,12 +223,17 @@
   },
   "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "大学物理课堂笔记/02-法拉第电磁感应定律.md",
+    "大学物理课堂笔记/00-电磁感应总览.md",
+    "mysql笔记/00-总览.md",
+    "概率论课堂笔记/01-古典概型与概率公式.md",
+    "大学物理课堂笔记/01-磁通量与感应电动势.md",
+    "大学物理课堂笔记/01-磁通量与感应电动势.md.tmp.39792.700fed59da3b",
     "概率论课堂笔记/00-总览.md",
     "大学物理课堂笔记",
     "计算机网络课堂笔记",
     "概率论课堂笔记",
     "未命名.md",
-    "mysql笔记/00-总览.md",
     "mysql笔记/11-DQL基本查询.md",
     "mysql笔记/09-DML数据操作.md",
     "mysql笔记/06-约束Constraints.md",
@@ -243,7 +244,6 @@
     "mysql笔记/13-LIMIT分页查询.md.tmp.3436.8408fa7158c8",
     "mysql笔记/12-ORDERBY排序.md.tmp.3436.83946a40ef1e",
     "mysql笔记/11-DQL基本查询.md.tmp.3436.8a71b600f288",
-    "mysql笔记/10-函数.md.tmp.3436.75e8eca5dfc5",
     "mysql笔记/16-DCL数据控制语言.md",
     "mysql笔记/15-GROUPBY分组查询.md",
     "mysql笔记/14-聚合函数.md",
@@ -259,10 +259,6 @@
     "实验/1.1.md",
     "实验/第二章/2.2.md",
     "实验/第二章/2.1.md",
-    "实验/第一章/1.3.md",
-    "实验/第一章/1.2.md",
-    "实验/第一章/1.1.md",
-    "实验/1.2.md",
     "Pasted image 20260903124932.png"
   ]
 }

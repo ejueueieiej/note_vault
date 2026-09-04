@@ -4,11 +4,21 @@
   "title": "/teaching-note-generator 在概率论课堂笔记下生成笔记",
   "titleGenerationStatus": "failed",
   "createdAt": 1788526745309,
-  "lastActivityAt": 1788526745309,
+  "lastActivityAt": 1788527008694,
   "sessionId": "ff2147e7-964e-4816-a55b-ca249e534679",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "ff2147e7-964e-4816-a55b-ca249e534679"
   },
-  "linkedContentPath": "概率论课堂笔记"
+  "linkedContentPath": "概率论课堂笔记",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 185,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 34944,
+    "contextWindow": 1000000,
+    "contextTokens": 35129,
+    "percentage": 4,
+    "contextWindowIsAuthoritative": true
+  }
 }

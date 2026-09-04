@@ -4,11 +4,21 @@
   "title": "/teaching-note-generator 在大学物理课堂笔记文件夹下下生成笔记",
   "titleGenerationStatus": "failed",
   "createdAt": 1788526898326,
-  "lastActivityAt": 1788526898326,
+  "lastActivityAt": 1788527013522,
   "sessionId": "c2067c0f-3e3f-4983-a4e3-2f910ae591d6",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "c2067c0f-3e3f-4983-a4e3-2f910ae591d6"
   },
-  "linkedContentPath": "大学物理课堂笔记"
+  "linkedContentPath": "大学物理课堂笔记",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 1104,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 25664,
+    "contextWindow": 1000000,
+    "contextTokens": 26768,
+    "percentage": 3,
+    "contextWindowIsAuthoritative": true
+  }
 }
