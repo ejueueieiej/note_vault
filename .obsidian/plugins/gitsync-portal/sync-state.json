@@ -2,10 +2,10 @@
   "version": 1,
   "favorites": [],
   "history": [
+    "note/mysql笔记/16-DCL数据控制语言.md",
     "note/mysql笔记/06-约束Constraints.md",
     "note/mysql笔记/11-DQL基本查询.md",
     "note/mysql笔记/02-SQL语句分类.md",
-    "note/mysql笔记/16-DCL数据控制语言.md",
     "note/mysql笔记/15-GROUPBY分组查询.md",
     "note/mysql笔记/00-总览.md",
     "note/Java笔记/01-JVM-JRE-JDK三大核心概念.md",
