@@ -194,16 +194,11 @@
                       "conversationId": "conv-1788448788134-zrqlb5bit"
                     },
                     {
-                      "tabId": "tab-1788449229411-r5ld51v",
-                      "conversationId": "conv-1788449376595-z3beo9a3m"
-                    },
-                    {
                       "tabId": "tab-1788526686538-he1qk2r",
-                      "conversationId": null,
-                      "draftModel": "opus"
+                      "conversationId": "conv-1788526745295-50k9n5oby"
                     }
                   ],
-                  "activeTabId": "tab-1788526686538-he1qk2r"
+                  "activeTabId": "tab-1788448764506-hu1yf4g"
                 }
               },
               "icon": "bot",
@@ -232,6 +227,8 @@
   },
   "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "大学物理课堂笔记",
+    "计算机网络课堂笔记",
     "概率论课堂笔记",
     "未命名.md",
     "mysql笔记/00-总览.md",
@@ -254,8 +251,6 @@
     "mysql笔记/12-ORDERBY排序.md",
     "mysql笔记/08-DDL表操作-删除.md",
     "mysql笔记/07-DDL表操作-修改.md",
-    "mysql笔记/16-DCL数据控制语言.md.bak",
-    "mysql笔记/15-GROUPBY分组查询.md.bak",
     "实验/02-第二章/2.2.md",
     "实验/02-第二章/2.1.md",
     "实验/01-第一章/1.3.md",

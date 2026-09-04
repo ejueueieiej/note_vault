@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788526745295-50k9n5oby",
+  "providerId": "claude",
+  "title": "/teaching-note-generator 在概率论课堂笔记下生成笔记",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788526745309,
+  "lastActivityAt": 1788526745309,
+  "sessionId": "ff2147e7-964e-4816-a55b-ca249e534679",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "ff2147e7-964e-4816-a55b-ca249e534679"
+  },
+  "linkedContentPath": "概率论课堂笔记"
+}
