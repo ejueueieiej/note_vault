@@ -190,15 +190,16 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1788448764506-hu1yf4g",
-                      "conversationId": "conv-1788448788134-zrqlb5bit"
-                    },
-                    {
                       "tabId": "tab-1788526686538-he1qk2r",
                       "conversationId": "conv-1788526745295-50k9n5oby"
+                    },
+                    {
+                      "tabId": "tab-1788526819515-xvuci9q",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1788448764506-hu1yf4g"
+                  "activeTabId": "tab-1788526819515-xvuci9q"
                 }
               },
               "icon": "bot",
