@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/10-函数.md",
+                "file": "mysql笔记/11-DQL基本查询.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-函数"
+              "title": "11-DQL基本查询"
             }
           }
         ]
@@ -224,6 +224,7 @@
   },
   "active": "bde5bc7f1404f9cd",
   "lastOpenFiles": [
+    "mysql笔记/10-函数.md",
     "mysql笔记/16-DCL数据控制语言.md",
     "javawab网页开发/00-总览.md",
     "javawab网页开发/03-视频标签.md",
@@ -259,7 +260,6 @@
     "mysql笔记/00-总览.md",
     "概率论课堂笔记/01-古典概型与概率公式.md",
     "概率论课堂笔记/00-总览.md",
-    "未命名.md",
     "Pasted image 20260903124932.png"
   ]
 }
