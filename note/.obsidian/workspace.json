@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mysql笔记/06-约束Constraints.md",
+                "file": "mysql笔记/09-DML数据操作.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "06-约束Constraints"
+              "title": "09-DML数据操作"
             }
           }
         ]
@@ -225,8 +225,8 @@
   "active": "bde5bc7f1404f9cd",
   "lastOpenFiles": [
     "mysql笔记/07-DDL表操作-修改.md",
-    "mysql笔记/04-DDL表操作-查询与创建.md",
     "mysql笔记/06-约束Constraints.md",
+    "mysql笔记/04-DDL表操作-查询与创建.md",
     "mysql笔记/09-DML数据操作.md",
     "mysql笔记/10-函数.md",
     "mysql笔记/11-DQL基本查询.md",
