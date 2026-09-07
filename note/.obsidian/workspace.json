@@ -190,15 +190,16 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1788526686538-he1qk2r",
-                      "conversationId": "conv-1788526745295-50k9n5oby"
-                    },
-                    {
                       "tabId": "tab-1788755504422-umlor6z",
                       "conversationId": "conv-1788755551932-aidr2silm"
+                    },
+                    {
+                      "tabId": "tab-1788755653461-73w31dg",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1788755504422-umlor6z"
+                  "activeTabId": "tab-1788755653461-73w31dg"
                 }
               },
               "icon": "bot",
@@ -227,6 +228,8 @@
   },
   "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "计算机组成原理/第2章-运算方法和运算器",
+    "计算机组成原理",
     "mysql笔记/04-DDL表操作-查询与创建.md",
     "mysql笔记/06-约束Constraints.md",
     "mysql笔记/09-DML数据操作.md",
@@ -259,10 +262,8 @@
     "计算机网络课堂笔记/第1章-概述/03-互联网的组成.md",
     "大学物理课堂笔记/第1章-质点运动学",
     "计算机网络课堂笔记/03-互联网的组成.md.tmp.39192.5bab73385c8e",
-    "计算机网络课堂笔记/02-互联网发展历程.md.tmp.39192.eb627d59e97c",
     "概率论笔记/第1章-随机事件及其概率/01-古典概型.md",
     "概率论笔记/第1章-随机事件及其概率/03-条件概率与乘法公式.md",
-    "概率论笔记/第1章-随机事件及其概率/02-概率的定义.md",
     "Pasted image 20260903124932.png"
   ]
 }
