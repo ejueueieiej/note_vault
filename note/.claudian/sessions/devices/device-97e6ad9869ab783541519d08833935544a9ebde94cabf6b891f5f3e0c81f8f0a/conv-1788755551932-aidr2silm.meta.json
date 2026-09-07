@@ -4,7 +4,7 @@
   "title": "/teaching-note-generator",
   "titleGenerationStatus": "failed",
   "createdAt": 1788755551944,
-  "lastActivityAt": 1788756449155,
+  "lastActivityAt": 1788756531013,
   "sessionId": "8747b2d0-be2f-4228-a9be-1476cecf2885",
   "selectedModel": "opus",
   "providerState": {
@@ -13,11 +13,11 @@
   "linkedContentPath": "javawab网页开发",
   "usage": {
     "model": "opus",
-    "inputTokens": 465,
+    "inputTokens": 689,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 65664,
+    "cacheReadInputTokens": 69888,
     "contextWindow": 1000000,
-    "contextTokens": 66129,
+    "contextTokens": 70577,
     "percentage": 7,
     "contextWindowIsAuthoritative": true
   }

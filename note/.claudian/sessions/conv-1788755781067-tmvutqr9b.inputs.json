@@ -41,7 +41,8 @@
       "canonicalText": "我在图片中为你分好章，2.1.1为01，2.1.2为02，请你自行调整，同时我还更新了目录结构，你在总览中业绩的调整 /teaching-note-generator",
       "images": [],
       "contentDigest": "54dfe936f7ba09ae5a45512ff73e109adabae337207b8a115059de3a5aba0e8a",
-      "providerUserMessageId": "e4639e18-9969-42fc-98c6-a396c94c0b1a"
+      "providerUserMessageId": "e4639e18-9969-42fc-98c6-a396c94c0b1a",
+      "providerAssistantMessageId": "c72452f8-6a91-40dc-aa02-5f43d2c8d97e"
     }
   ]
 }

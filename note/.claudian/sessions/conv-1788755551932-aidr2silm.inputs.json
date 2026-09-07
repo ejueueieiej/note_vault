@@ -83,7 +83,8 @@
       "canonicalText": "顺序没衔接上",
       "images": [],
       "contentDigest": "e124113cfa72802f9b054fab630a2f3552726eec84ad3233f490332f60d88eba",
-      "providerUserMessageId": "f4282f1e-fe4a-4242-8b46-27c2cc751bc7"
+      "providerUserMessageId": "f4282f1e-fe4a-4242-8b46-27c2cc751bc7",
+      "providerAssistantMessageId": "aee98b13-fd21-4b8b-82bc-c7506331368c"
     }
   ]
 }

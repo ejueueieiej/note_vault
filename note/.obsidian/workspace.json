@@ -13,44 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/03-机器码表示法.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03-机器码表示法"
-            }
-          },
-          {
-            "id": "cfb15ec0607e6082",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/03-机器码表示法.md",
+                "file": "javawab网页开发/05-盒模型.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03-机器码表示法"
-            }
-          },
-          {
-            "id": "9214e51a28f1dc01",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/02-十进制数串表示.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02-十进制数串表示"
+              "title": "05-盒模型"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -227,7 +198,7 @@
                       "conversationId": "conv-1788755781067-tmvutqr9b"
                     }
                   ],
-                  "activeTabId": "tab-1788755653461-73w31dg"
+                  "activeTabId": "tab-1788755504422-umlor6z"
                 }
               },
               "icon": "bot",
@@ -254,8 +225,19 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "2e0d46e43a3befe6",
+  "active": "bde5bc7f1404f9cd",
   "lastOpenFiles": [
+    "javawab网页开发/00-总览.md",
+    "计算机组成原理/00-总览.md.tmp.6860.9ce039b70faa",
+    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/02-机器码表示法.md",
+    "javawab网页开发/00-总览.md.tmp.16120.bac3a5063d4d",
+    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/02-十进制数串表示.md",
+    "javawab网页开发/00-总览.md.tmp.16120.a5a67ba3e266",
+    "javawab网页开发/03-视频标签.md.tmp.16120.ea8188a78b90",
+    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/01-数制格式.md",
+    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/01-数制格式.md.tmp.6860.8100f9db3150",
+    "javawab网页开发/05-盒模型.md.tmp.16120.317b2a4bd3ec",
+    "javawab网页开发/04-文本样式.md.tmp.16120.979b91537623",
     "javawab网页开发/05-盒模型.md",
     "javawab网页开发/04-文本样式.md",
     "javawab网页开发/02-CSS引入与选择器.md.tmp.16120.c26080887691",
@@ -263,21 +245,13 @@
     "javawab网页开发/06-盒模型.md",
     "javawab网页开发/06-盒模型.md.tmp.16120.8c40e2628eb7",
     "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/03-机器码表示法.md",
-    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法",
     "javawab网页开发/05-文本样式.md",
-    "javawab网页开发/05-文本样式.md.tmp.16120.7ea6ed1ddc5f",
     "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/01-定点数与浮点数.md",
-    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/02-十进制数串表示.md",
     "计算机组成原理/00-总览.md",
     "javawab网页开发/04-文本样式与盒模型.md",
-    "计算机组成原理/第2章-运算方法和运算器/03-机器码表示法.md.tmp.6860.6b037f7cf416",
-    "计算机组成原理/第2章-运算方法和运算器/01-定点数与浮点数.md.tmp.6860.af979731148f",
     "javawab网页开发/03-视频标签.md",
     "javawab网页开发/01-HTML基础.md",
     "mysql笔记/06-约束Constraints.md",
-    "javawab网页开发/02-CSS引入与选择器.md.tmp.16120.248cb987aaeb",
-    "javawab网页开发/00-总览.md.tmp.16120.cfc4d0ce71cb",
-    "javawab网页开发/00-总览.md.tmp.16120.8bfc1c197863",
     "mysql笔记/04-DDL表操作-查询与创建.md",
     "mysql笔记/09-DML数据操作.md",
     "mysql笔记/08-DDL表操作-删除.md",
@@ -285,13 +259,9 @@
     "mysql笔记/10-函数.md",
     "mysql笔记/11-DQL基本查询.md",
     "mysql笔记/16-DCL数据控制语言.md",
-    "javawab网页开发/00-总览.md",
     "javawab网页开发/02-CSS引入与选择器.md",
     "Java笔记/02-Java开发流程.md",
     "Java笔记/01-JVM-JRE-JDK三大核心概念.md",
-    "大学物理课堂笔记/第1章-质点运动学/03-加速度.md",
-    "大学物理课堂笔记/第1章-质点运动学/02-速度与速率.md",
-    "大学物理课堂笔记/第1章-质点运动学/01-位矢与运动方程.md",
     "Pasted image 20260903124932.png"
   ]
 }
