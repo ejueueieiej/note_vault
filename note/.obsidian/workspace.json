@@ -196,6 +196,11 @@
                     {
                       "tabId": "tab-1788796839130-ba1lzcc",
                       "conversationId": "conv-1788796952841-6noxaug4x"
+                    },
+                    {
+                      "tabId": "tab-1788798476969-f2xuxd8",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
                   "activeTabId": "tab-1788796839130-ba1lzcc"
@@ -225,7 +230,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "bde5bc7f1404f9cd",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "大学物理课堂笔记/第1章-质点运动学/1.1质点运动的描述/01-位矢与运动方程.md",
     "大学物理课堂笔记/00-总览.md.tmp.35228.3fac58807a4e",
