@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788755781067-tmvutqr9b",
+  "providerId": "claude",
+  "title": "/teaching-note-generator",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788755781076,
+  "lastActivityAt": 1788755781076,
+  "sessionId": "dfafbe56-0e35-430a-b7e1-e2ebee5e9f0d",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "dfafbe56-0e35-430a-b7e1-e2ebee5e9f0d"
+  },
+  "linkedContentPath": "计算机组成原理"
+}
