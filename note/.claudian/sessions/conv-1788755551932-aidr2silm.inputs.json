@@ -29,6 +29,18 @@
       "contentDigest": "15ff78a6bd2d77e53a6f5c4e411657930a22bf7b3749db2f55516c5c08ec0489",
       "providerUserMessageId": "d6b96f93-69ba-425c-a90c-1629d82f5024",
       "providerAssistantMessageId": "55b4736f-3cb4-4aa4-b599-d1831b8dca85"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788756006930-5rz6oee",
+      "userTurnOrdinal": 2,
+      "state": "staged",
+      "localMessageId": "msg-1788756006926-l3e3xvg",
+      "timestamp": 1788756006926,
+      "rawDisplayText": "问个问题，div是盒子结构的哪一部分",
+      "canonicalText": "问个问题，div是盒子结构的哪一部分",
+      "images": [],
+      "contentDigest": "08cea2c800c23305ba6007c2d3c96095f5cb5825407eb48488cf18573cd39f7b"
     }
   ]
 }
