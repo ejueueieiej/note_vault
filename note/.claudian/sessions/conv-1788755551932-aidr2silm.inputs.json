@@ -34,13 +34,27 @@
       "schemaVersion": 1,
       "id": "msg-1788756006930-5rz6oee",
       "userTurnOrdinal": 2,
-      "state": "staged",
+      "state": "accepted",
       "localMessageId": "msg-1788756006926-l3e3xvg",
       "timestamp": 1788756006926,
       "rawDisplayText": "问个问题，div是盒子结构的哪一部分",
       "canonicalText": "问个问题，div是盒子结构的哪一部分",
       "images": [],
-      "contentDigest": "08cea2c800c23305ba6007c2d3c96095f5cb5825407eb48488cf18573cd39f7b"
+      "contentDigest": "08cea2c800c23305ba6007c2d3c96095f5cb5825407eb48488cf18573cd39f7b",
+      "providerUserMessageId": "353c1261-b879-46f3-87de-a32fe5d2ed85",
+      "providerAssistantMessageId": "2ed925d5-df3e-4649-b301-c604c8ae82bc"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788756115968-jd1ox7b",
+      "userTurnOrdinal": 3,
+      "state": "staged",
+      "localMessageId": "msg-1788756115962-o3513et",
+      "timestamp": 1788756115962,
+      "rawDisplayText": "那如果我外面的宽度设置很大的话，为了不改变盒子本身的长宽，盒子本身就会缩小对吗",
+      "canonicalText": "那如果我外面的宽度设置很大的话，为了不改变盒子本身的长宽，盒子本身就会缩小对吗",
+      "images": [],
+      "contentDigest": "ef227d0c9cd6a78c1264627f41d959707b10eb6593bb1dc87d3a7cf4328928eb"
     }
   ]
 }
