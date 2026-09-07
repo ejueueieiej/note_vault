@@ -48,13 +48,28 @@
       "schemaVersion": 1,
       "id": "msg-1788756115968-jd1ox7b",
       "userTurnOrdinal": 3,
-      "state": "staged",
+      "state": "accepted",
       "localMessageId": "msg-1788756115962-o3513et",
       "timestamp": 1788756115962,
       "rawDisplayText": "那如果我外面的宽度设置很大的话，为了不改变盒子本身的长宽，盒子本身就会缩小对吗",
       "canonicalText": "那如果我外面的宽度设置很大的话，为了不改变盒子本身的长宽，盒子本身就会缩小对吗",
       "images": [],
-      "contentDigest": "ef227d0c9cd6a78c1264627f41d959707b10eb6593bb1dc87d3a7cf4328928eb"
+      "contentDigest": "ef227d0c9cd6a78c1264627f41d959707b10eb6593bb1dc87d3a7cf4328928eb",
+      "providerUserMessageId": "b0225005-11fb-4903-b6b8-fed1f0ba033e",
+      "providerAssistantMessageId": "7216e433-9d3e-4fe8-a457-bd4dad87c093"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788756211090-68jmi3h",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1788756211086-lihve1c",
+      "timestamp": 1788756211086,
+      "rawDisplayText": "/teaching-note-generator 帮我把04中的文本样式单独拆分成一个笔记，盒模型，拆成一个笔记",
+      "canonicalText": "/teaching-note-generator 帮我把04中的文本样式单独拆分成一个笔记，盒模型，拆成一个笔记",
+      "images": [],
+      "contentDigest": "1c6ad2d1270e3bce0e3a44c649f8a9cfe4405c3440be481e595c48bca617916b",
+      "providerUserMessageId": "9237a5d0-dcc0-41a4-ab81-7beb358ea01b"
     }
   ]
 }
