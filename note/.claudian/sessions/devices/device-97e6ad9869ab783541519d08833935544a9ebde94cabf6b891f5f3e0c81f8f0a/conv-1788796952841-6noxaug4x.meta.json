@@ -4,7 +4,7 @@
   "title": "/teaching-note-generator",
   "titleGenerationStatus": "failed",
   "createdAt": 1788796952855,
-  "lastActivityAt": 1788798519689,
+  "lastActivityAt": 1788798629998,
   "sessionId": "8f3bdc1c-7dcd-45ca-8eb4-6695f464d6be",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "大学物理课堂笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 345,
+    "inputTokens": 1439,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 37248,
+    "cacheReadInputTokens": 46912,
     "contextWindow": 1000000,
-    "contextTokens": 37593,
-    "percentage": 4,
+    "contextTokens": 48351,
+    "percentage": 5,
     "contextWindowIsAuthoritative": true
   }
 }
