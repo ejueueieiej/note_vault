@@ -192,9 +192,13 @@
                     {
                       "tabId": "tab-1788526686538-he1qk2r",
                       "conversationId": "conv-1788526745295-50k9n5oby"
+                    },
+                    {
+                      "tabId": "tab-1788755504422-umlor6z",
+                      "conversationId": "conv-1788755551932-aidr2silm"
                     }
                   ],
-                  "activeTabId": "tab-1788526686538-he1qk2r"
+                  "activeTabId": "tab-1788755504422-umlor6z"
                 }
               },
               "icon": "bot",
@@ -206,8 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 509.1666259765625,
-    "collapsed": true
+    "width": 509.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "bde5bc7f1404f9cd",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "mysql笔记/04-DDL表操作-查询与创建.md",
     "mysql笔记/06-约束Constraints.md",
