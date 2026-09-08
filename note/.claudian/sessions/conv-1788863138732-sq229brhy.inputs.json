@@ -29,6 +29,19 @@
       "contentDigest": "13ad6343921947cc76341ded728dd3868af0e85aeb43723de20c2b33239d8706",
       "providerUserMessageId": "272ad60e-3d47-451b-87c3-4a5af5fb7dd2",
       "providerAssistantMessageId": "78639448-cb3f-4cf8-9892-f0aea4c54bcc"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1788863480031-zwkrt7k",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1788863480028-zeg99yl",
+      "timestamp": 1788863480028,
+      "rawDisplayText": "把2.1中跟2.2有关的内容移过去",
+      "canonicalText": "把2.1中跟2.2有关的内容移过去",
+      "images": [],
+      "contentDigest": "8d982148959f24695b6412f2985628e4b16406f91e59eeba5342b88e7c0a8c2c",
+      "providerUserMessageId": "fb2805c2-e20e-4ed8-9742-cbb4ae08ed6a"
     }
   ]
 }
