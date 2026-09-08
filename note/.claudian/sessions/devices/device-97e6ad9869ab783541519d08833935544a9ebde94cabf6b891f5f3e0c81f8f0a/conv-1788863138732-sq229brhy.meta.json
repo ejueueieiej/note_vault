@@ -4,7 +4,7 @@
   "title": "/teaching-note-generator",
   "titleGenerationStatus": "failed",
   "createdAt": 1788863138740,
-  "lastActivityAt": 1788863480028,
+  "lastActivityAt": 1788866472850,
   "sessionId": "b5eb731e-3881-421f-b338-b062859d1ee6",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "计算机组成原理",
   "usage": {
     "model": "opus",
-    "inputTokens": 1427,
+    "inputTokens": 72,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 39296,
+    "cacheReadInputTokens": 57728,
     "contextWindow": 1000000,
-    "contextTokens": 40723,
-    "percentage": 4,
+    "contextTokens": 57800,
+    "percentage": 6,
     "contextWindowIsAuthoritative": true
   }
 }
