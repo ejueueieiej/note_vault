@@ -1,0 +1,14 @@
+{
+  "id": "conv-1788961925435-7j9atu1wm",
+  "providerId": "claude",
+  "title": "/teaching-note-generator",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1788961925457,
+  "lastActivityAt": 1788961925457,
+  "sessionId": "6c1ef423-50b0-421e-8f0a-62f7fda03d31",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "6c1ef423-50b0-421e-8f0a-62f7fda03d31"
+  },
+  "linkedContentPath": "mysql笔记"
+}
