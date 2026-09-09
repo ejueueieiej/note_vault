@@ -187,6 +187,10 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1788961630737-clsncx7",
+                      "conversationId": "conv-1788961791000-jm96tpm6w"
+                    },
+                    {
+                      "tabId": "tab-1788961794533-z8y295d",
                       "conversationId": null,
                       "draftModel": "opus"
                     }
