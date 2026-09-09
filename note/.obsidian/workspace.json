@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "72024f6daabb0ac1",
+        "id": "b68f906aa0139851",
         "type": "tabs",
         "children": [
           {
-            "id": "bde5bc7f1404f9cd",
+            "id": "4c0d25647eeb8749",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/03-变速圆周运动.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "03-变速圆周运动"
+              "title": "新标签页"
             }
           }
         ]
@@ -221,7 +217,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "bde5bc7f1404f9cd",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
     "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/02-匀速圆周运动.md",
     "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/04-匀变速圆周运动.md",
