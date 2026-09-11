@@ -56,6 +56,20 @@
       "contentDigest": "8be24577a6cbb1fb414bea4143427cebf4988967d2419a1c4b75e5831e87a7c1",
       "providerUserMessageId": "f9ec8646-e3b6-44e3-ba5d-00e9b236bb63",
       "providerAssistantMessageId": "fdf3f2f7-a774-4d7a-8719-ad7a43210e1e"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789102134318-m3kqpyu",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1789102134312-lcvrmvg",
+      "timestamp": 1789102134312,
+      "rawDisplayText": "TTL是什么意思",
+      "canonicalText": "TTL是什么意思",
+      "images": [],
+      "contentDigest": "c9b3922f950fff8eb90c21c52320458ea9a9a97a5a15a789d7b76564ad41cff3",
+      "providerUserMessageId": "4fe44a5c-ef7e-4483-938e-d372cd60999e",
+      "providerAssistantMessageId": "afdfbe68-4fab-43b9-8211-2291b52fb9e4"
     }
   ]
 }

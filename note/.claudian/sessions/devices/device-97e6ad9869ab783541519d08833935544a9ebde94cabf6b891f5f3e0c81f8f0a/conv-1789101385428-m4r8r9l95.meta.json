@@ -4,7 +4,7 @@
   "title": "生成教学笔记",
   "titleGenerationStatus": "success",
   "createdAt": 1789101385438,
-  "lastActivityAt": 1789101971302,
+  "lastActivityAt": 1789102155725,
   "sessionId": "dffc4a65-3d86-48b8-993f-bc0625b5b107",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "大学物理课堂笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 1922,
+    "inputTokens": 226414,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 56192,
+    "cacheReadInputTokens": 59648,
     "contextWindow": 1000000,
-    "contextTokens": 58114,
-    "percentage": 6,
+    "contextTokens": 286062,
+    "percentage": 29,
     "contextWindowIsAuthoritative": true
   }
 }
