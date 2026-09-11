@@ -11,14 +11,10 @@
             "id": "4c0d25647eeb8749",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "javawab网页开发/06-弹性布局.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "06-弹性布局"
+              "title": "新标签页"
             }
           }
         ]
@@ -198,7 +194,7 @@
                       "conversationId": "conv-1788961925435-7j9atu1wm"
                     }
                   ],
-                  "activeTabId": "tab-1788961630737-clsncx7"
+                  "activeTabId": "tab-1788961794533-z8y295d"
                 }
               },
               "icon": "bot",
@@ -227,9 +223,13 @@
   },
   "active": "4c0d25647eeb8749",
   "lastOpenFiles": [
+    "notes-output/mysql-多表查询/02-连接查询.md",
+    "mysql笔记/19-自连接与联合查询.md",
+    "mysql笔记/18-连接查询.md",
+    "mysql笔记/17-多表关系.md",
+    "javawab网页开发/06-弹性布局.md",
     "notes-output/mysql-多表查询/03-自连接与联合查询.md",
     "notes-output/mysql-多表查询/03-自连接与联合查询.md.tmp.38744.3c1e25dc7554",
-    "notes-output/mysql-多表查询/02-连接查询.md",
     "notes-output/mysql-多表查询/02-连接查询.md.tmp.38744.a345764b83d7",
     "notes-output/mysql-多表查询/01-多表关系.md",
     "notes-output/mysql-多表查询/01-多表关系.md.tmp.38744.282ec8dd608f",
@@ -240,7 +240,6 @@
     "javawab网页开发/00-总览.md.tmp.40856.b803a07367fb",
     "javawab网页开发/00-总览.md.tmp.40856.3e41bfdd5aa4",
     "javawab网页开发/00-总览.md.tmp.40856.649308bd5839",
-    "javawab网页开发/06-弹性布局.md",
     "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/02-匀速圆周运动.md",
     "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/04-匀变速圆周运动.md",
     "大学物理课堂笔记/第1章-质点运动学/1.3圆周运动/03-变速圆周运动.md",
@@ -260,9 +259,6 @@
     "javawab网页开发/04-文本样式.md",
     "javawab网页开发/06-盒模型.md",
     "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/03-机器码表示法.md",
-    "javawab网页开发/05-文本样式.md",
-    "计算机组成原理/第2章-运算方法和运算器/2.1数据与文字的表示方法/01-定点数与浮点数.md",
-    "javawab网页开发/04-文本样式与盒模型.md",
     "Pasted image 20260903124932.png"
   ]
 }
