@@ -206,12 +206,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 753.8333129882812,
-    "collapsed": true
+    "width": 753.8333129882812
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -226,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "4c0d25647eeb8749",
+  "active": "aace8dd3a3f5b209",
   "lastOpenFiles": [
     "概率论笔记/第1章-随机事件及其概率/01-古典概型.md",
     "大学物理课堂笔记/第2章-牛顿运动定律/2.1牛顿运动定律/03-牛顿第三定律与受力分析.md",
