@@ -187,11 +187,15 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1789101232650-zz1hvll",
+                      "conversationId": "conv-1789101345190-g2lw2u4s2"
+                    },
+                    {
+                      "tabId": "tab-1789101349246-z1fektm",
                       "conversationId": null,
                       "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1789101232650-zz1hvll"
+                  "activeTabId": "tab-1789101349246-z1fektm"
                 }
               },
               "icon": "bot",
