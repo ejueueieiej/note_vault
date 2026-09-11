@@ -84,6 +84,20 @@
       "contentDigest": "050719f249cabf4994ceee226a58e71aa2fec2b74a6b8807658c4eaa77572fd1",
       "providerUserMessageId": "296f6996-4fef-4a22-851a-1eb93b6cec88",
       "providerAssistantMessageId": "14c729c9-a950-4f05-b84e-c62c8853e446"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789102455293-xvf9nbb",
+      "userTurnOrdinal": 6,
+      "state": "accepted",
+      "localMessageId": "msg-1789102455287-4bt9acp",
+      "timestamp": 1789102455287,
+      "rawDisplayText": "C，下班，走了走了",
+      "canonicalText": "C，下班，走了走了",
+      "images": [],
+      "contentDigest": "74a0b570205f1b1798d88e34794c853d88fdd75936cb423b617bf4feba348987",
+      "providerUserMessageId": "b6cf4a9c-0486-413f-8feb-084010df4c9f",
+      "providerAssistantMessageId": "1456ce31-d217-41d1-920e-505ac039b952"
     }
   ]
 }
