@@ -4,9 +4,9 @@
   "title": "查看或切换当前模型",
   "titleGenerationStatus": "success",
   "createdAt": 1789101120709,
-  "lastActivityAt": 1789101125271,
+  "lastActivityAt": 1789101207659,
   "sessionId": "6acb3397-c8f4-48da-83de-92f41cf46e79",
-  "selectedModel": "fable",
+  "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "6acb3397-c8f4-48da-83de-92f41cf46e79"
   },
