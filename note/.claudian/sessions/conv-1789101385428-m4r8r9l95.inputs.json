@@ -70,6 +70,19 @@
       "contentDigest": "c9b3922f950fff8eb90c21c52320458ea9a9a97a5a15a789d7b76564ad41cff3",
       "providerUserMessageId": "4fe44a5c-ef7e-4483-938e-d372cd60999e",
       "providerAssistantMessageId": "afdfbe68-4fab-43b9-8211-2291b52fb9e4"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789102242372-agk137a",
+      "userTurnOrdinal": 5,
+      "state": "accepted",
+      "localMessageId": "msg-1789102242365-hshcu3l",
+      "timestamp": 1789102242365,
+      "rawDisplayText": "那不能延长这个时间",
+      "canonicalText": "那不能延长这个时间",
+      "images": [],
+      "contentDigest": "050719f249cabf4994ceee226a58e71aa2fec2b74a6b8807658c4eaa77572fd1",
+      "providerUserMessageId": "296f6996-4fef-4a22-851a-1eb93b6cec88"
     }
   ]
 }
