@@ -1,0 +1,14 @@
+{
+  "id": "conv-1789101385428-m4r8r9l95",
+  "providerId": "claude",
+  "title": "生成教学笔记",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789101385438,
+  "lastActivityAt": 1789101385438,
+  "sessionId": "dffc4a65-3d86-48b8-993f-bc0625b5b107",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "dffc4a65-3d86-48b8-993f-bc0625b5b107"
+  },
+  "linkedContentPath": "大学物理课堂笔记"
+}
