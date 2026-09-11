@@ -186,11 +186,12 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1789101112881-viaiffz",
-                      "conversationId": "conv-1789101120702-f1zxve26s"
+                      "tabId": "tab-1789101232650-zz1hvll",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1789101112881-viaiffz"
+                  "activeTabId": "tab-1789101232650-zz1hvll"
                 }
               },
               "icon": "bot",
