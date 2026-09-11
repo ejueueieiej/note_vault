@@ -4,11 +4,21 @@
   "title": "生成教学笔记",
   "titleGenerationStatus": "success",
   "createdAt": 1789101345200,
-  "lastActivityAt": 1789101345200,
+  "lastActivityAt": 1789101553696,
   "sessionId": "a7d3d8ea-4545-45da-b639-bf05df26645e",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "a7d3d8ea-4545-45da-b639-bf05df26645e"
   },
-  "linkedContentPath": "概率论笔记"
+  "linkedContentPath": "概率论笔记",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 393,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 45184,
+    "contextWindow": 1000000,
+    "contextTokens": 45577,
+    "percentage": 5,
+    "contextWindowIsAuthoritative": true
+  }
 }

@@ -27,7 +27,8 @@
         }
       ],
       "contentDigest": "336373a7ac3c98d9ac7f4239f776c4796cb0008ce2fe9a3f51ad510e3b4a56cc",
-      "providerUserMessageId": "7dbf4bd6-181b-4ba5-96f1-ec31bfd14c6c"
+      "providerUserMessageId": "7dbf4bd6-181b-4ba5-96f1-ec31bfd14c6c",
+      "providerAssistantMessageId": "060ce604-b860-464f-9ac4-c93b17baf491"
     }
   ]
 }
