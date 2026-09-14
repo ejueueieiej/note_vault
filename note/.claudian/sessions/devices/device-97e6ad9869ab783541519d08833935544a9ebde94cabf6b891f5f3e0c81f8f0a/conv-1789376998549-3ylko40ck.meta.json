@@ -4,11 +4,21 @@
   "title": "CSS外部引入方法详解",
   "titleGenerationStatus": "success",
   "createdAt": 1789376998558,
-  "lastActivityAt": 1789376998558,
+  "lastActivityAt": 1789377029677,
   "sessionId": "7c2e1f8e-b74b-4437-a333-e28ef98b8e13",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "7c2e1f8e-b74b-4437-a333-e28ef98b8e13"
   },
-  "linkedContentPath": "javawab网页开发/02-CSS引入与选择器.md"
+  "linkedContentPath": "javawab网页开发/02-CSS引入与选择器.md",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 2409,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 24704,
+    "contextWindow": 1000000,
+    "contextTokens": 27113,
+    "percentage": 3,
+    "contextWindowIsAuthoritative": true
+  }
 }
