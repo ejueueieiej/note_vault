@@ -1,0 +1,14 @@
+{
+  "id": "conv-1789397024729-k63fxlx4k",
+  "providerId": "claude",
+  "title": "创建教学笔记生成器",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789397024765,
+  "lastActivityAt": 1789397024765,
+  "sessionId": "d92c19aa-d030-44a8-aa63-438706693af2",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "d92c19aa-d030-44a8-aa63-438706693af2"
+  },
+  "linkedContentPath": "大学物理课堂笔记"
+}

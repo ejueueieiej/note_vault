@@ -190,15 +190,11 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1789101349246-z1fektm",
-                      "conversationId": "conv-1789101385428-m4r8r9l95"
-                    },
-                    {
-                      "tabId": "tab-1789376964626-rs194cp",
-                      "conversationId": "conv-1789376998549-3ylko40ck"
+                      "tabId": "tab-1789396946119-jvw8qw7",
+                      "conversationId": "conv-1789397024729-k63fxlx4k"
                     }
                   ],
-                  "activeTabId": "tab-1789376964626-rs194cp"
+                  "activeTabId": "tab-1789396946119-jvw8qw7"
                 }
               },
               "icon": "bot",
@@ -225,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "4c0d25647eeb8749",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "mysql笔记/19-自连接与联合查询.md",
     "mysql笔记/18-连接查询.md",
