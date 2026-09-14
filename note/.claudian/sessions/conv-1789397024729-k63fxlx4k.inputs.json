@@ -36,6 +36,19 @@
       ],
       "contentDigest": "0e52203162ab2c3665a6c443b2eb31e927024f7469cf94a64c7c3f1888971da8",
       "providerUserMessageId": "b32c5a34-1ae2-4c05-854f-0c5bbfef1496"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789397632867-xjht565",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1789397632861-q0vtivf",
+      "timestamp": 1789397632861,
+      "rawDisplayText": "继续",
+      "canonicalText": "继续",
+      "images": [],
+      "contentDigest": "65f454414e2fda4840658901f9399831363ad75712ba36b930b5ad393f72f7b7",
+      "providerUserMessageId": "0c042633-3b01-4c68-a4a1-de9899a2e127"
     }
   ]
 }
