@@ -190,15 +190,15 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1789101232650-zz1hvll",
-                      "conversationId": "conv-1789101345190-g2lw2u4s2"
-                    },
-                    {
                       "tabId": "tab-1789101349246-z1fektm",
                       "conversationId": "conv-1789101385428-m4r8r9l95"
+                    },
+                    {
+                      "tabId": "tab-1789376964626-rs194cp",
+                      "conversationId": "conv-1789376998549-3ylko40ck"
                     }
                   ],
-                  "activeTabId": "tab-1789101349246-z1fektm"
+                  "activeTabId": "tab-1789376964626-rs194cp"
                 }
               },
               "icon": "bot",
@@ -210,8 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 504.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -226,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "4c0d25647eeb8749",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "大学物理课堂笔记/00-总览.md",
     "概率论笔记/第1章-随机事件及其概率/01-古典概型.md",

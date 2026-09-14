@@ -1,0 +1,14 @@
+{
+  "id": "conv-1789376998549-3ylko40ck",
+  "providerId": "claude",
+  "title": "CSS外部引入方法详解",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789376998558,
+  "lastActivityAt": 1789376998558,
+  "sessionId": "7c2e1f8e-b74b-4437-a333-e28ef98b8e13",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "7c2e1f8e-b74b-4437-a333-e28ef98b8e13"
+  },
+  "linkedContentPath": "javawab网页开发/02-CSS引入与选择器.md"
+}

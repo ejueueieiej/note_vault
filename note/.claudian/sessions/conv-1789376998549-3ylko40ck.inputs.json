@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1789376998549-3ylko40ck",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789376998761-af9vawx",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1789376998547-mq4yugu",
+      "timestamp": 1789376998547,
+      "rawDisplayText": "css的外部引入是怎么做到的，详细讲讲（回答即可）",
+      "canonicalText": "css的外部引入是怎么做到的，详细讲讲（回答即可）",
+      "context": {
+        "linkedContent": {
+          "path": "javawab网页开发/02-CSS引入与选择器.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "e674ff2c4689fa0a88097ae6673a1c8b987e636d937ed410c3c4aa4d926a180e",
+      "providerUserMessageId": "991bf31b-0797-479b-8ae6-1c465c0db1da"
+    }
+  ]
+}
