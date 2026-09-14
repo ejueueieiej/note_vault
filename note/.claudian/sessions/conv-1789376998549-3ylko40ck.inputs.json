@@ -46,7 +46,8 @@
       "canonicalText": "那rel可以省略吗",
       "images": [],
       "contentDigest": "65f49b87ad892074190a2b661e57460c10effc78173f1545dbf81065d42a2a39",
-      "providerUserMessageId": "f795d57c-72f7-4dcb-bdba-3f2f2dab3b17"
+      "providerUserMessageId": "f795d57c-72f7-4dcb-bdba-3f2f2dab3b17",
+      "providerAssistantMessageId": "2f4d01a3-dc9f-470a-9a66-afc50ad59c35"
     }
   ]
 }
