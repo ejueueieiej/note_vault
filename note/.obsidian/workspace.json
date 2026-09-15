@@ -192,9 +192,14 @@
                     {
                       "tabId": "tab-1789396946119-jvw8qw7",
                       "conversationId": "conv-1789397024729-k63fxlx4k"
+                    },
+                    {
+                      "tabId": "tab-1789477030614-f55d3o3",
+                      "conversationId": null,
+                      "draftModel": "opus"
                     }
                   ],
-                  "activeTabId": "tab-1789396946119-jvw8qw7"
+                  "activeTabId": "tab-1789477030614-f55d3o3"
                 }
               },
               "icon": "bot",
