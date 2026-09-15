@@ -65,6 +65,20 @@
       "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
       "providerUserMessageId": "52ee09c0-1e9b-47cc-9efb-60d1621cf1a1",
       "providerAssistantMessageId": "7d5cc7b7-e645-4b66-9236-731f60299595"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789478528775-w1g4r2t",
+      "userTurnOrdinal": 4,
+      "state": "accepted",
+      "localMessageId": "msg-1789478528770-uu2c6g1",
+      "timestamp": 1789478528770,
+      "rawDisplayText": "/model",
+      "canonicalText": "/model",
+      "images": [],
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "3519d70a-4366-4193-b526-6ee3e59a1ded",
+      "providerAssistantMessageId": "0fa8e2b4-84c9-449a-93fd-ab342704c7b8"
     }
   ]
 }

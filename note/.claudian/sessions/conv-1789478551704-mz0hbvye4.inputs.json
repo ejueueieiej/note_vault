@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1789478551704-mz0hbvye4",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789478551772-atmuw0x",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1789478551702-bew4upb",
+      "timestamp": 1789478551702,
+      "rawDisplayText": "你好",
+      "canonicalText": "你好",
+      "images": [],
+      "contentDigest": "815b1925f3db319cfc8ef8cad8a91b3f8b512f630d8f82635cb105e93e666c2a",
+      "providerUserMessageId": "9e35f196-3a46-44e6-8d97-2775f5fb32b5"
+    }
+  ]
+}

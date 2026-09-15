@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b68f906aa0139851",
+        "id": "5e50c6841a5a1bf3",
         "type": "tabs",
         "children": [
           {
-            "id": "4c0d25647eeb8749",
+            "id": "9ba6e53668fefec7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "mysql笔记/18-连接查询.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "18-连接查询"
+              "title": "新标签页"
             }
           }
         ]
@@ -192,9 +188,13 @@
                     {
                       "tabId": "tab-1789396946119-jvw8qw7",
                       "conversationId": "conv-1789397024729-k63fxlx4k"
+                    },
+                    {
+                      "tabId": "tab-1789478545538-l6hs22v",
+                      "conversationId": "conv-1789478551704-mz0hbvye4"
                     }
                   ],
-                  "activeTabId": "tab-1789396946119-jvw8qw7"
+                  "activeTabId": "tab-1789478545538-l6hs22v"
                 }
               },
               "icon": "bot",
