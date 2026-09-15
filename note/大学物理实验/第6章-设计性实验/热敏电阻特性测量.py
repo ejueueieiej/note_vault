@@ -14,6 +14,7 @@
   变换令 Y = ln Rt，X = 1/T (K⁻¹)，做最小二乘线性拟合 Y = A + B·X，
   则 a = e^A，b = B（单位 K）
 """
+import os
 import sys
 import numpy as np
 import matplotlib
@@ -27,6 +28,9 @@ try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
     pass
+
+# 切换到脚本所在目录，图表统一存入同目录 figures/
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 # ---------- 中文字体 ----------
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "SimSun", "Arial Unicode MS"]
@@ -118,8 +122,8 @@ for xi, yi in zip(tC, Ig):
     ax.annotate(f"{yi:.3f}", (xi, yi), textcoords="offset points",
                 xytext=(0, 8), ha="center", fontsize=8, color="#555555")
 fig.tight_layout()
-fig.savefig("大学物理课堂笔记/第6章-设计性实验/figures/fig1_温度-Ig定标曲线.png")
-fig.savefig("大学物理课堂笔记/第6章-设计性实验/figures/fig1_温度-Ig定标曲线.pdf")
+fig.savefig("figures/fig1_温度-Ig定标曲线.png")
+fig.savefig("figures/fig1_温度-Ig定标曲线.pdf")
 plt.close(fig)
 
 # ================= 五、图 2: Ig - Rt =================
@@ -147,8 +151,8 @@ for xi, yi in zip(Ig, Rt):
     ax.annotate(f"{yi:.0f}", (xi, yi), textcoords="offset points",
                 xytext=(0, 9), ha="center", fontsize=8, color="#555555")
 fig.tight_layout()
-fig.savefig("大学物理课堂笔记/第6章-设计性实验/figures/fig2_Ig-Rt曲线.png")
-fig.savefig("大学物理课堂笔记/第6章-设计性实验/figures/fig2_Ig-Rt曲线.pdf")
+fig.savefig("figures/fig2_Ig-Rt曲线.png")
+fig.savefig("figures/fig2_Ig-Rt曲线.pdf")
 plt.close(fig)
 
 print("\n图片已保存:")

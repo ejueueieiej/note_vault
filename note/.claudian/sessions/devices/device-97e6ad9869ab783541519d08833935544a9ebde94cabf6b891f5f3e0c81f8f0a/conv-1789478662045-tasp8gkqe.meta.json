@@ -4,7 +4,7 @@
   "title": "计算电阻温度系数α并绘制温度-Ig与Ig-Rt拟合图",
   "titleGenerationStatus": "success",
   "createdAt": 1789478662086,
-  "lastActivityAt": 1789478926293,
+  "lastActivityAt": 1789479014142,
   "sessionId": "d688bec2-ac3c-46a6-842e-34f2b2b598be",
   "selectedModel": "opus",
   "providerState": {
@@ -12,12 +12,12 @@
   },
   "usage": {
     "model": "opus",
-    "inputTokens": 185,
+    "inputTokens": 602,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 48128,
+    "cacheReadInputTokens": 57088,
     "contextWindow": 1000000,
-    "contextTokens": 48313,
-    "percentage": 5,
+    "contextTokens": 57690,
+    "percentage": 6,
     "contextWindowIsAuthoritative": true
   }
 }
