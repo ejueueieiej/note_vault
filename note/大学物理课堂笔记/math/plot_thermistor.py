@@ -92,12 +92,12 @@ ax2.scatter(Ig, Rt, s=65, c="#d64545", zorder=5,
             edgecolors="white", linewidths=0.8, label="实验数据点")
 xg = np.linspace(Ig.min(), Ig.max(), 400)
 ax2.plot(xg, a2 * np.exp(-b2 * xg), "-", color="#2f9e44", lw=2,
-         label=f"指数拟合  $R_t$ = $a e^{-bI_g}$，  $R^2$ = {R2_exp2:.5f}")
+         label="指数拟合  $R_t = a\\,e^{-b I_g}$，  $R^2$ = %.5f" % R2_exp2)
 
-ax2.text(0.36, 0.955,
+ax2.text(0.03, 0.06,
          "拟合结果：$R_t$ = %.1f $e^{-%.3f\\,I_g}$\n$R^2$ = %.5f"
          % (a2, b2, R2_exp2),
-         transform=ax2.transAxes, fontsize=10.5, va="top",
+         transform=ax2.transAxes, fontsize=10.5, va="bottom", ha="left",
          bbox=dict(boxstyle="round,pad=0.45", fc="#fffbe6", ec="#d6c68c", lw=0.8))
 
 ax2.set_xlabel("电流  $I_g$  (mA)")
@@ -113,7 +113,7 @@ fig2.savefig("fig2_Ig_Rt_fit.png")
 plt.close(fig2)
 
 # ------------------------- 数值输出 -------------------------
-print("二次拟合   : Ig = %.6e τ² + %.6e τ + %.6e   R² = %.6f" % (*c2, R2_quad))
-print("指数拟合   : Ig = %.6e e^(%.6f τ) + %.6e        R² = %.6f" % (ae, be, ce, R2_exp))
-print("Rt 指数拟合: Rt = %.2f e^(-%.5f Ig)            R² = %.6f" % (a2, b2, R2_exp2))
-print("已保存: fig1_tau_Ig_fit.png, fig2_Ig_Rt_fit.png")
+print("Quadratic fit : Ig = %.6e*t^2 + %.6e*t + %.6e   R2 = %.6f" % (*c2, R2_quad))
+print("Exp fit       : Ig = %.6e*exp(%.6f*t) + %.6e     R2 = %.6f" % (ae, be, ce, R2_exp))
+print("Rt exp fit    : Rt = %.2f*exp(-%.5f*Ig)         R2 = %.6f" % (a2, b2, R2_exp2))
+print("Saved: fig1_tau_Ig_fit.png, fig2_Ig_Rt_fit.png")
