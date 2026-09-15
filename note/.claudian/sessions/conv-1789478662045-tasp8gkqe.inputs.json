@@ -30,7 +30,21 @@
         }
       ],
       "contentDigest": "1880d6fc6e704460d0ee4b81b7c748396ab437447e80237ebba5d47f042c543d",
-      "providerUserMessageId": "42e92ae6-fc70-4422-9ef3-b4c43817501d"
+      "providerUserMessageId": "42e92ae6-fc70-4422-9ef3-b4c43817501d",
+      "providerAssistantMessageId": "fa5e7f63-22ab-418d-89fa-9a03695280f5"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789478926299-a6v229o",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1789478926293-9zw7a7h",
+      "timestamp": 1789478926293,
+      "rawDisplayText": "目录改回去，这些东西我不打算放笔记里",
+      "canonicalText": "目录改回去，这些东西我不打算放笔记里",
+      "images": [],
+      "contentDigest": "f8b43cee180e3ef096c687c2968c50b758dbb47839f8eb786f1b25a28c1c5c19",
+      "providerUserMessageId": "2ac70cee-1559-4a63-8ea1-84256ead3761"
     }
   ]
 }

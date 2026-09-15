@@ -11,10 +11,14 @@
             "id": "9ba6e53668fefec7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "大学物理课堂笔记/第6章-设计性实验/01-热敏电阻特性测量.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "01-热敏电阻特性测量"
             }
           }
         ]
@@ -221,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "9ba6e53668fefec7",
   "lastOpenFiles": [
     "大学物理课堂笔记/第6章-设计性实验/01-热敏电阻特性测量.md",
     "大学物理课堂笔记/第6章-设计性实验/热敏电阻特性测量.py.tmp.2804.c04abd7ec9ea",
