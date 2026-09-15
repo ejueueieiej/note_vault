@@ -14,6 +14,34 @@
       "images": [],
       "contentDigest": "815b1925f3db319cfc8ef8cad8a91b3f8b512f630d8f82635cb105e93e666c2a",
       "providerUserMessageId": "9e35f196-3a46-44e6-8d97-2775f5fb32b5"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789478596299-pw23k9l",
+      "userTurnOrdinal": 2,
+      "state": "accepted",
+      "localMessageId": "msg-1789478596296-6osetgp",
+      "timestamp": 1789478596296,
+      "rawDisplayText": "你好",
+      "canonicalText": "你好",
+      "images": [],
+      "contentDigest": "815b1925f3db319cfc8ef8cad8a91b3f8b512f630d8f82635cb105e93e666c2a",
+      "providerUserMessageId": "9e35f196-3a46-44e6-8d97-2775f5fb32b5",
+      "providerAssistantMessageId": "134f9a28-a875-45c3-82a9-ff0b7c1f4f10"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789478604251-kr76821",
+      "userTurnOrdinal": 3,
+      "state": "accepted",
+      "localMessageId": "msg-1789478604248-l67xgto",
+      "timestamp": 1789478604248,
+      "rawDisplayText": "/model",
+      "canonicalText": "/model",
+      "images": [],
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "97650a1b-a0f3-4cd6-84fe-80022c88eb6e",
+      "providerAssistantMessageId": "b93d5fb7-9286-44c0-b7fa-54f1350fca8c"
     }
   ]
 }

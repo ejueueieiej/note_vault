@@ -4,7 +4,20 @@
   "title": "你好",
   "titleGenerationStatus": "failed",
   "createdAt": 1789478551707,
-  "lastActivityAt": 1789478555333,
-  "sessionId": null,
-  "selectedModel": "opus"
+  "lastActivityAt": 1789478604295,
+  "sessionId": "d69713ee-e4f9-42df-8962-d2902401cece",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "d69713ee-e4f9-42df-8962-d2902401cece"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
 }
