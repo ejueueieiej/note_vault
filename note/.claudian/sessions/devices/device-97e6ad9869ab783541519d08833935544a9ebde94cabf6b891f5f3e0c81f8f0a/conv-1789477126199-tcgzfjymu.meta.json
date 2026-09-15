@@ -1,0 +1,13 @@
+{
+  "id": "conv-1789477126199-tcgzfjymu",
+  "providerId": "claude",
+  "title": "绘制温度-ig与ig-rt散点图及拟合曲线",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789477126207,
+  "lastActivityAt": 1789477126207,
+  "sessionId": "5cd5c6e1-11ad-48dd-aa13-d34bc3ec61ef",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "5cd5c6e1-11ad-48dd-aa13-d34bc3ec61ef"
+  }
+}
