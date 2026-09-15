@@ -6,13 +6,15 @@
       "schemaVersion": 1,
       "id": "msg-1789477902594-n52jz6o",
       "userTurnOrdinal": 1,
-      "state": "staged",
+      "state": "accepted",
       "localMessageId": "msg-1789477902495-sfrg6bz",
       "timestamp": 1789477902495,
       "rawDisplayText": "/model",
       "canonicalText": "/model",
       "images": [],
-      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778"
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "b700ab8f-4e7a-47b6-82a7-c8daf148de8b",
+      "providerAssistantMessageId": "aaac1f5b-cbe8-4541-83e5-72ec82edd281"
     }
   ]
 }

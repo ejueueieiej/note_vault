@@ -1,0 +1,11 @@
+{
+  "id": "conv-1789477972662-b2clh0qb1",
+  "providerId": "claude",
+  "title": "/model",
+  "titleGenerationStatus": "pending",
+  "createdAt": 1789477972667,
+  "lastActivityAt": 1789477972667,
+  "sessionId": null,
+  "selectedModel": "opus",
+  "linkedContentPath": "mysql笔记/18-连接查询.md"
+}

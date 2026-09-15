@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1789477972662-b2clh0qb1",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789477972740-v8q0duf",
+      "userTurnOrdinal": 1,
+      "state": "staged",
+      "localMessageId": "msg-1789477972661-14kxty1",
+      "timestamp": 1789477972661,
+      "rawDisplayText": "/model",
+      "canonicalText": "/model",
+      "context": {
+        "linkedContent": {
+          "path": "mysql笔记/18-连接查询.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778"
+    }
+  ]
+}

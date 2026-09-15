@@ -1,10 +1,23 @@
 {
   "id": "conv-1789477902497-d9519gpu3",
   "providerId": "claude",
-  "title": "/model",
-  "titleGenerationStatus": "pending",
+  "title": "执行 /model 命令",
+  "titleGenerationStatus": "success",
   "createdAt": 1789477902501,
-  "lastActivityAt": 1789477902501,
-  "sessionId": null,
-  "selectedModel": "opus"
+  "lastActivityAt": 1789477907051,
+  "sessionId": "c0319b2c-a0f0-4e1f-bab8-6d2548d57ddf",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "c0319b2c-a0f0-4e1f-bab8-6d2548d57ddf"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
 }
