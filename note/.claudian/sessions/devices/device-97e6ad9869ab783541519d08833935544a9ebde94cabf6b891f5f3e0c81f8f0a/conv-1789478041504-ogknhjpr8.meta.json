@@ -1,0 +1,23 @@
+{
+  "id": "conv-1789478041504-ogknhjpr8",
+  "providerId": "claude",
+  "title": "查看或切换当前模型",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789478041508,
+  "lastActivityAt": 1789478045846,
+  "sessionId": "358ef0bf-8040-4c5f-93c1-e8b2dc14ffd3",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "358ef0bf-8040-4c5f-93c1-e8b2dc14ffd3"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

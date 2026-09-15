@@ -1,11 +1,24 @@
 {
   "id": "conv-1789477972662-b2clh0qb1",
   "providerId": "claude",
-  "title": "/model",
-  "titleGenerationStatus": "pending",
+  "title": "查看或切换模型设置",
+  "titleGenerationStatus": "success",
   "createdAt": 1789477972667,
-  "lastActivityAt": 1789477972667,
-  "sessionId": null,
+  "lastActivityAt": 1789477977631,
+  "sessionId": "3e02fe04-ae62-48d5-9f2d-abe92f44a6bd",
   "selectedModel": "opus",
-  "linkedContentPath": "mysql笔记/18-连接查询.md"
+  "providerState": {
+    "providerSessionId": "3e02fe04-ae62-48d5-9f2d-abe92f44a6bd"
+  },
+  "linkedContentPath": "mysql笔记/18-连接查询.md",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
 }

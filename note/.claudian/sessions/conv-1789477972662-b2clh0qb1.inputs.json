@@ -6,7 +6,7 @@
       "schemaVersion": 1,
       "id": "msg-1789477972740-v8q0duf",
       "userTurnOrdinal": 1,
-      "state": "staged",
+      "state": "accepted",
       "localMessageId": "msg-1789477972661-14kxty1",
       "timestamp": 1789477972661,
       "rawDisplayText": "/model",
@@ -17,7 +17,9 @@
         }
       },
       "images": [],
-      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778"
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "c33be210-26a8-4c74-9bc3-e3c43cf35508",
+      "providerAssistantMessageId": "9e9951ee-2aa2-425b-b33c-2837a6dea179"
     }
   ]
 }
