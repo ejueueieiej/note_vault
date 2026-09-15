@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1789477874500-v1cyhpik9",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789477874568-5sku197",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1789477874499-dyp9jfe",
+      "timestamp": 1789477874499,
+      "rawDisplayText": "/model",
+      "canonicalText": "/model",
+      "context": {
+        "linkedContent": {
+          "path": "mysql笔记/18-连接查询.md"
+        }
+      },
+      "images": [],
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "e91fb2b9-2237-4bb1-847d-8800786e9e87",
+      "providerAssistantMessageId": "0ce6ea86-c99c-4013-8627-3bb0d5d2b6a3"
+    }
+  ]
+}

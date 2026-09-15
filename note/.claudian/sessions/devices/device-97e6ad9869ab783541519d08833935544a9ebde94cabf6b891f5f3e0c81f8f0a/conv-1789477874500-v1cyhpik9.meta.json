@@ -1,0 +1,24 @@
+{
+  "id": "conv-1789477874500-v1cyhpik9",
+  "providerId": "claude",
+  "title": "切换 Claude Code 模型",
+  "titleGenerationStatus": "success",
+  "createdAt": 1789477874505,
+  "lastActivityAt": 1789477879321,
+  "sessionId": "24320599-fcbc-49ea-82fa-67f2c1280d44",
+  "selectedModel": "opus",
+  "providerState": {
+    "providerSessionId": "24320599-fcbc-49ea-82fa-67f2c1280d44"
+  },
+  "linkedContentPath": "mysql笔记/18-连接查询.md",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 1000000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

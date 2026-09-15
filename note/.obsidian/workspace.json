@@ -194,11 +194,15 @@
                       "conversationId": "conv-1789397024729-k63fxlx4k"
                     },
                     {
-                      "tabId": "tab-1789477784531-2rwh93k",
+                      "tabId": "tab-1789477835248-ahqww6k",
                       "conversationId": "conv-1789477815171-sduwcxddb"
+                    },
+                    {
+                      "tabId": "tab-1789477891171-5e3ldul",
+                      "conversationId": "conv-1789477902497-d9519gpu3"
                     }
                   ],
-                  "activeTabId": "tab-1789477784531-2rwh93k"
+                  "activeTabId": "tab-1789477891171-5e3ldul"
                 }
               },
               "icon": "bot",
