@@ -10,6 +10,8 @@
   "providerState": {
     "providerSessionId": "c0319b2c-a0f0-4e1f-bab8-6d2548d57ddf"
   },
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 0,

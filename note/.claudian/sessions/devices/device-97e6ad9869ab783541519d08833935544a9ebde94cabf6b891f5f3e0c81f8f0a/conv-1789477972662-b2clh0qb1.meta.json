@@ -11,6 +11,8 @@
     "providerSessionId": "3e02fe04-ae62-48d5-9f2d-abe92f44a6bd"
   },
   "linkedContentPath": "mysql笔记/18-连接查询.md",
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 0,

@@ -9,5 +9,7 @@
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "aa3be3f5-3feb-45b3-878b-a85c25a0e6a9"
-  }
+  },
+  "isPinned": false,
+  "isArchived": true
 }
