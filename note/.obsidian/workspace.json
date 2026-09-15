@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5e50c6841a5a1bf3",
+        "id": "55df42bff4d0e841",
         "type": "tabs",
         "children": [
           {
-            "id": "9ba6e53668fefec7",
+            "id": "e6f57ced99ab5a36",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig2_Ig-Rt曲线.png"
-              },
-              "icon": "lucide-image",
-              "title": "fig2_Ig-Rt曲线"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
             }
           }
         ]
@@ -194,9 +192,13 @@
                     {
                       "tabId": "tab-1789478621107-b0axug3",
                       "conversationId": "conv-1789478662045-tasp8gkqe"
+                    },
+                    {
+                      "tabId": "tab-1789486298672-1t6cine",
+                      "conversationId": "conv-1788961791000-jm96tpm6w"
                     }
                   ],
-                  "activeTabId": "tab-1789478621107-b0axug3"
+                  "activeTabId": "tab-1789486298672-1t6cine"
                 }
               },
               "icon": "bot",
@@ -208,8 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 625.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -224,8 +225,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "9ba6e53668fefec7",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
+    "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig2_Ig-Rt曲线.png",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig2_Ig-Rt曲线.pdf",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/01-热敏电阻特性测量.md",
     "大学物理实验/第6章-设计性实验/热敏电阻特性测量.py.md",
@@ -235,7 +237,6 @@
     "大学物理课堂笔记/00-总览.md.tmp.2804.c016b56bb8d5",
     "大学物理课堂笔记/00-总览.md.tmp.2804.7ac52fac0890",
     "大学物理课堂笔记/第6章-设计性实验/01-热敏电阻特性测量.md",
-    "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig2_Ig-Rt曲线.png",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig1_温度-Ig定标曲线.png",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig1_温度-Ig定标曲线.pdf",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures",
