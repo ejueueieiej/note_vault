@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "note/javawab网页开发/00-总览.md",
+                "file": "note/mysql笔记/19-自连接与联合查询.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-总览"
+              "title": "19-自连接与联合查询"
             }
           }
         ]
@@ -174,6 +174,7 @@
   },
   "active": "38c5d98ea47819f3",
   "lastOpenFiles": [
+    "note/javawab网页开发/00-总览.md",
     "note/大学物理课堂笔记/math/plot_thermistor.py",
     "note/大学物理课堂笔记/math/fig2_Ig_Rt_fit.png",
     "note/大学物理课堂笔记/math/fig1_tau_Ig_fit.png",
@@ -208,7 +209,6 @@
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.1冲量与动量定理/01-动量与冲量.md",
     "note/mysql笔记/19-自连接与联合查询.md",
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.3动能定理",
-    "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.2动量守恒",
     "note/mysql笔记/17-多表关系.md",
     "note/计算机组成原理/第2章-运算方法和运算器/2.2定点加减法的运算/01-定点加减法运算.md",
     "note/概率论笔记/第1章-随机事件及其概率/03-条件概率与乘法公式.md",
