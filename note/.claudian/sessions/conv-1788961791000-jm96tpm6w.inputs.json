@@ -73,7 +73,8 @@
         }
       ],
       "contentDigest": "a73ef57ae72ab3ca274b35b282114c009f3a306fdaa5ee88d827a41055f0f71b",
-      "providerUserMessageId": "5fcf3f93-3512-46eb-b848-2ba0afeca013"
+      "providerUserMessageId": "5fcf3f93-3512-46eb-b848-2ba0afeca013",
+      "providerAssistantMessageId": "ce2569d1-db4d-4c25-b0ba-2961e94e3363"
     }
   ]
 }
