@@ -190,14 +190,6 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1789396946119-jvw8qw7",
-                      "conversationId": "conv-1789397024729-k63fxlx4k"
-                    },
-                    {
-                      "tabId": "tab-1789478621107-b0axug3",
-                      "conversationId": "conv-1789478662045-tasp8gkqe"
-                    },
-                    {
                       "tabId": "tab-1789486298672-1t6cine",
                       "conversationId": "conv-1788961791000-jm96tpm6w"
                     }
@@ -210,7 +202,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -229,8 +221,9 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "aace8dd3a3f5b209",
+  "active": "b992bb45f5a65d7b",
   "lastOpenFiles": [
+    "javawab网页开发/html+css",
     "javawab网页开发/00-总览.md.tmp.42484.4bf5f5c4e601",
     "javawab网页开发/00-总览.md.tmp.42484.1eebd570fb15",
     "javawab网页开发/07-表单标签.md",
@@ -247,7 +240,6 @@
     "大学物理课堂笔记/第6章-设计性实验/01-热敏电阻特性测量.md",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig1_温度-Ig定标曲线.png",
     "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig1_温度-Ig定标曲线.pdf",
-    "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures",
     "大学物理课堂笔记/第6章-设计性实验/figures/fig2_Ig-Rt曲线.png",
     "大学物理课堂笔记/第6章-设计性实验/figures/fig1_温度-Ig定标曲线.png",
     "mysql笔记/18-连接查询.md",
