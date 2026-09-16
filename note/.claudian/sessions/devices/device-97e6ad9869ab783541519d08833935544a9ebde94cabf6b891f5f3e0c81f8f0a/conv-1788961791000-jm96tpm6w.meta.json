@@ -1,10 +1,10 @@
 {
   "id": "conv-1788961791000-jm96tpm6w",
   "providerId": "claude",
-  "title": "/teaching-note-generator",
+  "title": "javawab",
   "titleGenerationStatus": "failed",
   "createdAt": 1788961791022,
-  "lastActivityAt": 1789486921738,
+  "lastActivityAt": 1789549538652,
   "sessionId": "aa5f320b-0c67-4fb0-8f4b-c8041a3f7956",
   "selectedModel": "opus",
   "providerState": {
