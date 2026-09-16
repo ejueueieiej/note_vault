@@ -202,11 +202,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 625.833251953125
+    "width": 423.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b992bb45f5a65d7b",
+  "active": "aace8dd3a3f5b209",
   "lastOpenFiles": [
     "javawab网页开发/javascript",
     "javawab网页开发/html+css/未命名",
