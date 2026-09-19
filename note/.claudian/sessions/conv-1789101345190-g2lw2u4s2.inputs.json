@@ -50,7 +50,8 @@
         }
       ],
       "contentDigest": "dce445a96dff7f6083831f5567d775466a85671258cd2913d8b9d2d831b09cb4",
-      "providerUserMessageId": "a833c574-3a7d-4c81-a84a-9aa5bb6a1e52"
+      "providerUserMessageId": "a833c574-3a7d-4c81-a84a-9aa5bb6a1e52",
+      "providerAssistantMessageId": "2a6c71ec-489f-4d4b-a6e8-c1a58a551188"
     }
   ]
 }
