@@ -4,11 +4,21 @@
   "title": "整理笔记并调整3.3文件夹内容",
   "titleGenerationStatus": "success",
   "createdAt": 1789789831871,
-  "lastActivityAt": 1789789831871,
+  "lastActivityAt": 1789790151156,
   "sessionId": "c509e255-e6a2-4466-b361-ca3e78d0c737",
   "selectedModel": "opus",
   "providerState": {
     "providerSessionId": "c509e255-e6a2-4466-b361-ca3e78d0c737"
   },
-  "linkedContentPath": "大学物理课堂笔记"
+  "linkedContentPath": "大学物理课堂笔记",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 213,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 64384,
+    "contextWindow": 1000000,
+    "contextTokens": 64597,
+    "percentage": 6,
+    "contextWindowIsAuthoritative": true
+  }
 }

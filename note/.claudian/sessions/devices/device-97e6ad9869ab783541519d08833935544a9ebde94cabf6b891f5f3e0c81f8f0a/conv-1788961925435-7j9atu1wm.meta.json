@@ -4,7 +4,7 @@
   "title": "MySQL",
   "titleGenerationStatus": "failed",
   "createdAt": 1788961925457,
-  "lastActivityAt": 1789789560247,
+  "lastActivityAt": 1789790067422,
   "sessionId": "6c1ef423-50b0-421e-8f0a-62f7fda03d31",
   "selectedModel": "opus",
   "providerState": {
@@ -80,12 +80,12 @@
   "linkedContentPath": "mysql笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 5586,
+    "inputTokens": 383,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 20480,
+    "cacheReadInputTokens": 61696,
     "contextWindow": 1000000,
-    "contextTokens": 26066,
-    "percentage": 3,
+    "contextTokens": 62079,
+    "percentage": 6,
     "contextWindowIsAuthoritative": true
   }
 }

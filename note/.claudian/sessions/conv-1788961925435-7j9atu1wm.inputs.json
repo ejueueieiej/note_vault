@@ -66,7 +66,8 @@
         }
       ],
       "contentDigest": "f7effdcdeab2d683d9b02dad92847a836395fdeda1be24e38d9867414c00b222",
-      "providerUserMessageId": "831dc485-d3dc-4e42-896a-08313193a20d"
+      "providerUserMessageId": "831dc485-d3dc-4e42-896a-08313193a20d",
+      "providerAssistantMessageId": "dd8fbc72-a3d3-46d8-81bd-89457422e8e9"
     }
   ]
 }

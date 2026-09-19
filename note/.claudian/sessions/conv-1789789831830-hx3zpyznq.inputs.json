@@ -35,7 +35,8 @@
         }
       ],
       "contentDigest": "bfd44e60d008db927763cc4a8839c334c8181c860f18cf822767e072a74c6161",
-      "providerUserMessageId": "01e273de-2071-451a-9ce6-6384d44c7fd6"
+      "providerUserMessageId": "01e273de-2071-451a-9ce6-6384d44c7fd6",
+      "providerAssistantMessageId": "a0fdf4b3-f312-4777-8551-09907ab9ebb0"
     }
   ]
 }
