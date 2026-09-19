@@ -11,6 +11,8 @@
     "providerSessionId": "dffc4a65-3d86-48b8-993f-bc0625b5b107"
   },
   "linkedContentPath": "大学物理课堂笔记",
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 1530,
