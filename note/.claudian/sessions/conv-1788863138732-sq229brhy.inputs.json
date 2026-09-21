@@ -153,6 +153,20 @@
       "images": [],
       "contentDigest": "dd6d01e7930bb40b2ab780ab75f674acdf733f120777ce968d12ba43517db5c8",
       "providerUserMessageId": "ee766603-c1e3-4211-a996-f4901e62824c"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789967687196-ja6glu9",
+      "userTurnOrdinal": 8,
+      "state": "accepted",
+      "localMessageId": "msg-1789967687190-5npcqt6",
+      "timestamp": 1789967687190,
+      "rawDisplayText": "\"D:\\vivo办公套件\\接收文件\\pictureRelay\\Screenshot_2026_0920_151949.png\"，地址在这",
+      "canonicalText": "\"D:\\vivo办公套件\\接收文件\\pictureRelay\\Screenshot_2026_0920_151949.png\"，地址在这",
+      "images": [],
+      "contentDigest": "5b64209721b31058e9496290ca09f0dd91a3554032196dbe44a779a310cfaff9",
+      "providerUserMessageId": "43ae46a7-3db1-4b90-9a5e-e256cc7ca051",
+      "providerAssistantMessageId": "9960f2db-db8d-4f35-9404-6ef12d18370f"
     }
   ]
 }
