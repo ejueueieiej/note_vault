@@ -190,14 +190,6 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1789789391799-u6v3ibi",
-                      "conversationId": "conv-1788961925435-7j9atu1wm"
-                    },
-                    {
-                      "tabId": "tab-1789789642220-90y1wfs",
-                      "conversationId": "conv-1789789831830-hx3zpyznq"
-                    },
-                    {
                       "tabId": "tab-1789789951398-b9uad2v",
                       "conversationId": "conv-1788863138732-sq229brhy"
                     }
@@ -210,11 +202,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 539.1666259765625
+    "width": 731.8333129882812
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -229,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "aace8dd3a3f5b209",
+  "active": "2e0d46e43a3befe6",
   "lastOpenFiles": [
     "计算机组成原理/第1章-计算机系统概述/1.3计算机的性能指标/01-计算机的性能指标.md",
     "计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/04-计算机系统的层次结构.md",

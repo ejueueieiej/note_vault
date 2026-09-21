@@ -152,7 +152,8 @@
       "canonicalText": "你这图片生成的一言难尽啊，你还是把你画的删了，然后将原图保存到与总览同级的地方然后做好命名再调用吧",
       "images": [],
       "contentDigest": "dd6d01e7930bb40b2ab780ab75f674acdf733f120777ce968d12ba43517db5c8",
-      "providerUserMessageId": "ee766603-c1e3-4211-a996-f4901e62824c"
+      "providerUserMessageId": "ee766603-c1e3-4211-a996-f4901e62824c",
+      "providerAssistantMessageId": "ca75537e-4d05-464a-b321-8787bb31a07e"
     },
     {
       "schemaVersion": 1,

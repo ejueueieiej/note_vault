@@ -6,5 +6,7 @@
   "lastActivityAt": 1788863062252,
   "sessionId": null,
   "selectedModel": "opus",
-  "linkedContentPath": "计算机组成原理"
+  "linkedContentPath": "计算机组成原理",
+  "isPinned": false,
+  "isArchived": true
 }
