@@ -372,9 +372,97 @@
       "folder": "copilot/skills"
     }
   },
-  "providers": {},
-  "configuredModels": [],
-  "backends": {},
+  "providers": {
+    "2fcf1141-5fd7-47df-b197-b15ff9b89bcd": {
+      "providerType": "openai-compatible",
+      "displayName": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com",
+      "enableCors": false,
+      "requiresApiKey": true,
+      "origin": {
+        "kind": "byok",
+        "catalogProviderId": "deepseek"
+      },
+      "providerId": "2fcf1141-5fd7-47df-b197-b15ff9b89bcd",
+      "addedAt": 1789984256214,
+      "apiKeyKeychainId": "copilot-v5babe73a-provider-2fcf1141-5fd7-47df-b197-b15ff9b89bcd"
+    }
+  },
+  "configuredModels": [
+    {
+      "configuredModelId": "e6174f01-78ee-4220-8e37-7254a1990aeb",
+      "providerId": "2fcf1141-5fd7-47df-b197-b15ff9b89bcd",
+      "info": {
+        "id": "deepseek-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-10",
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cacheRead": 0.003
+        }
+      },
+      "configuredAt": 1789984256216
+    },
+    {
+      "configuredModelId": "5654ea3e-7d7e-47ea-9268-8868f9ba1de5",
+      "providerId": "2fcf1141-5fd7-47df-b197-b15ff9b89bcd",
+      "info": {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-08-12",
+        "cost": {
+          "input": 0.435,
+          "output": 0.87,
+          "cacheRead": 0.003625
+        }
+      },
+      "configuredAt": 1789984256216
+    }
+  ],
+  "backends": {
+    "chat": {
+      "enabledModels": [
+        "e6174f01-78ee-4220-8e37-7254a1990aeb",
+        "5654ea3e-7d7e-47ea-9268-8868f9ba1de5"
+      ]
+    },
+    "opencode": {
+      "enabledModels": [
+        "e6174f01-78ee-4220-8e37-7254a1990aeb",
+        "5654ea3e-7d7e-47ea-9268-8868f9ba1de5"
+      ]
+    }
+  },
   "copilotPlusCatalog": {
     "models": [
       {

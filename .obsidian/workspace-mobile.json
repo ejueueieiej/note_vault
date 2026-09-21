@@ -157,9 +157,19 @@
           "icon": "lucide-list",
           "title": "大纲"
         }
+      },
+      {
+        "id": "7dfc3425b5a3cf93",
+        "type": "leaf",
+        "state": {
+          "type": "copilot-chat-view",
+          "state": {},
+          "icon": "message-square",
+          "title": "Copilot (Quick Chat)"
+        }
       }
     ],
-    "currentTab": 2
+    "currentTab": 3
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -175,8 +185,11 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "38c5d98ea47819f3",
+  "active": "7dfc3425b5a3cf93",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/笔记总结请求@20260921_175131.md",
+    "copilot/copilot-conversations",
+    "copilot",
     "Tars/prompt.zh.md",
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
     "Tars",
@@ -211,9 +224,6 @@
     "note/mysql笔记/20-子查询.md",
     "note/javawab网页开发/01-html+css/08-表格标签.md",
     "note/javawab网页开发/01-html+css/07-表单标签.md",
-    "note/javawab网页开发/01-html+css/06-弹性布局.md",
-    "note/javawab网页开发/01-html+css",
-    "note/javawab网页开发/html+css",
     "note/大学物理课堂笔记/math/fig2_Ig_Rt_fit.png",
     "note/大学物理课堂笔记/math/fig1_tau_Ig_fit.png",
     "note/大学物理课堂笔记/math/crop_table.png",
