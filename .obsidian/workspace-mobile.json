@@ -105,7 +105,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "7e4d4a4cb0af483a",
@@ -121,7 +121,7 @@
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
-            "showSearch": false,
+            "showSearch": true,
             "searchQuery": "",
             "backlinkCollapsed": false,
             "unlinkedCollapsed": true
@@ -173,10 +173,10 @@
       "marvis:Open marvis": false
     }
   },
-  "active": "aa9cd83bf3150013",
+  "active": "4cbd18ecc2432b21",
   "lastOpenFiles": [
-    "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.5功能原理与机械能守恒/01-机械能守恒定律.md",
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
+    "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.5功能原理与机械能守恒/01-机械能守恒定律.md",
     "note/计算机组成原理/第1章-计算机系统概述/1.3计算机的性能指标/01-计算机的性能指标.md",
     "note/计算机组成原理/第1章-计算机系统概述/1.3计算机的性能指标",
     "note/计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/04-计算机系统的层次结构.md",

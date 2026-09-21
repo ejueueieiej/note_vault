@@ -35,7 +35,7 @@
   "promptTemplates": [],
   "enableInternalLink": true,
   "enableInternalLinkForAssistantMsg": false,
-  "answerDelayInMilliseconds": 2000,
+  "answerDelayInMilliseconds": 1500,
   "confirmRegenerate": true,
   "enableTagSuggest": true,
   "tagSuggestMaxLineLength": 20,
