@@ -117,7 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "note/概率论笔记/第2章-一维随机变量及其分布/01-随机变量的概念.md",
+            "file": "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -169,10 +169,11 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "gitsync-portal:打开 GitSync Portal": false
+      "gitsync-portal:打开 GitSync Portal": false,
+      "marvis:Open marvis": false
     }
   },
-  "active": "38c5d98ea47819f3",
+  "active": "aa9cd83bf3150013",
   "lastOpenFiles": [
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.5功能原理与机械能守恒/01-机械能守恒定律.md",
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
