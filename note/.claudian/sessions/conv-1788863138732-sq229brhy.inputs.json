@@ -138,7 +138,21 @@
         }
       ],
       "contentDigest": "d604daeac7c3215ff3e32eb1a94acafca47170e9f782b8dd5bbaebf88a3a844b",
-      "providerUserMessageId": "f8bbe1ea-b59e-45b4-a071-ec9b3e8b68bd"
+      "providerUserMessageId": "f8bbe1ea-b59e-45b4-a071-ec9b3e8b68bd",
+      "providerAssistantMessageId": "de0f13ed-6083-489d-b5f7-eb22a50c2aac"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789967536459-u685stp",
+      "userTurnOrdinal": 7,
+      "state": "accepted",
+      "localMessageId": "msg-1789967536453-iwl3y85",
+      "timestamp": 1789967536453,
+      "rawDisplayText": "你这图片生成的一言难尽啊，你还是把你画的删了，然后将原图保存到与总览同级的地方然后做好命名再调用吧",
+      "canonicalText": "你这图片生成的一言难尽啊，你还是把你画的删了，然后将原图保存到与总览同级的地方然后做好命名再调用吧",
+      "images": [],
+      "contentDigest": "dd6d01e7930bb40b2ab780ab75f674acdf733f120777ce968d12ba43517db5c8",
+      "providerUserMessageId": "ee766603-c1e3-4211-a996-f4901e62824c"
     }
   ]
 }
