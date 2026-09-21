@@ -167,6 +167,20 @@
       "contentDigest": "5b64209721b31058e9496290ca09f0dd91a3554032196dbe44a779a310cfaff9",
       "providerUserMessageId": "43ae46a7-3db1-4b90-9a5e-e256cc7ca051",
       "providerAssistantMessageId": "9960f2db-db8d-4f35-9404-6ef12d18370f"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1789967833153-p9sx49n",
+      "userTurnOrdinal": 9,
+      "state": "accepted",
+      "localMessageId": "msg-1789967833147-9rg7sox",
+      "timestamp": 1789967833147,
+      "rawDisplayText": "创建一个专门的图片文件夹，并在图片命名中标注好图片放在了哪里",
+      "canonicalText": "创建一个专门的图片文件夹，并在图片命名中标注好图片放在了哪里",
+      "images": [],
+      "contentDigest": "a31e668f246bd2b9984a6b96dde083fa48b2e913a4b336f719f31cb95bec1b4a",
+      "providerUserMessageId": "01bca8be-81af-4437-81b7-ac479a19c598",
+      "providerAssistantMessageId": "637af3df-60fd-4d5f-9485-2991cfdda38e"
     }
   ]
 }
