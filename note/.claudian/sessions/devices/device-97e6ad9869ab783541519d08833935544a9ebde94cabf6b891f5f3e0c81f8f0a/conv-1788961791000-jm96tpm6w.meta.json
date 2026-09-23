@@ -4,7 +4,7 @@
   "title": "javawab",
   "titleGenerationStatus": "failed",
   "createdAt": 1788961791022,
-  "lastActivityAt": 1790153256845,
+  "lastActivityAt": 1790153879686,
   "sessionId": "aa5f320b-0c67-4fb0-8f4b-c8041a3f7956",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "javawab网页开发",
   "usage": {
     "model": "opus",
-    "inputTokens": 276,
+    "inputTokens": 549,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 66304,
+    "cacheReadInputTokens": 100352,
     "contextWindow": 1000000,
-    "contextTokens": 66580,
-    "percentage": 7,
+    "contextTokens": 100901,
+    "percentage": 10,
     "contextWindowIsAuthoritative": true
   }
 }

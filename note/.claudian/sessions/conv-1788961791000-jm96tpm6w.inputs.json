@@ -149,7 +149,8 @@
       "canonicalText": "继续",
       "images": [],
       "contentDigest": "65f454414e2fda4840658901f9399831363ad75712ba36b930b5ad393f72f7b7",
-      "providerUserMessageId": "1d57c8ea-dc87-42a0-a03d-6f82cc794d07"
+      "providerUserMessageId": "1d57c8ea-dc87-42a0-a03d-6f82cc794d07",
+      "providerAssistantMessageId": "149a5ad6-c302-493a-a88c-60e699128589"
     }
   ]
 }
