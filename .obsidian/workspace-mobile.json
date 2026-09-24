@@ -164,8 +164,8 @@
         "state": {
           "type": "copilot-chat-view",
           "state": {},
-          "icon": "message-square",
-          "title": "Copilot (Quick Chat)"
+          "icon": "lucide-ghost",
+          "title": "copilot-chat-view"
         }
       }
     ],
@@ -181,11 +181,10 @@
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
       "gitsync-portal:打开 GitSync Portal": false,
-      "marvis:Open marvis": false,
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "7dfc3425b5a3cf93",
+  "active": "38c5d98ea47819f3",
   "lastOpenFiles": [
     "copilot/copilot-conversations/笔记总结请求@20260921_175131.md",
     "copilot/copilot-conversations",
