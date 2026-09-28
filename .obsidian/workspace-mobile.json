@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
+                "file": "note/mysql笔记/06-约束Constraints.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03-功能原理"
+              "title": "06-约束Constraints"
             }
           }
         ]
@@ -157,19 +157,9 @@
           "icon": "lucide-list",
           "title": "大纲"
         }
-      },
-      {
-        "id": "7dfc3425b5a3cf93",
-        "type": "leaf",
-        "state": {
-          "type": "copilot-chat-view",
-          "state": {},
-          "icon": "lucide-ghost",
-          "title": "copilot-chat-view"
-        }
       }
     ],
-    "currentTab": 3
+    "currentTab": 2
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -179,18 +169,17 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false,
-      "gitsync-portal:打开 GitSync Portal": false,
-      "copilot:Open Copilot Chat": false
+      "bases:新建数据库": false
     }
   },
   "active": "38c5d98ea47819f3",
   "lastOpenFiles": [
+    "note/mysql笔记/05-MySQL数据类型.md",
+    "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
     "copilot/copilot-conversations/笔记总结请求@20260921_175131.md",
     "copilot/copilot-conversations",
     "copilot",
     "Tars/prompt.zh.md",
-    "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.4保守力与非保守力/03-功能原理.md",
     "Tars",
     "note/大学物理课堂笔记/第3章-动量守恒定律和能量守恒定律/3.5功能原理与机械能守恒/01-机械能守恒定律.md",
     "note/计算机组成原理/第1章-计算机系统概述/1.3计算机的性能指标/01-计算机的性能指标.md",
@@ -222,7 +211,6 @@
     "note/mysql笔记/21-事务.md",
     "note/mysql笔记/20-子查询.md",
     "note/javawab网页开发/01-html+css/08-表格标签.md",
-    "note/javawab网页开发/01-html+css/07-表单标签.md",
     "note/大学物理课堂笔记/math/fig2_Ig_Rt_fit.png",
     "note/大学物理课堂笔记/math/fig1_tau_Ig_fit.png",
     "note/大学物理课堂笔记/math/crop_table.png",
