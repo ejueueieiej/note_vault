@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "37a52d0ebec753e3",
+    "id": "6f5995d850dae9c7",
     "type": "split",
     "children": [
       {
-        "id": "f279c7d641dfc09a",
+        "id": "2192363b8f47e9a6",
         "type": "tabs",
         "children": [
           {
-            "id": "ce23a5411d9bcc3f",
+            "id": "554fbeff2a92af86",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "mysql笔记/04-DDL表操作-查询与创建.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "04-DDL表操作-查询与创建"
+              "title": "新标签页"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "3e9ce37ce2af1ee5",
+    "id": "efa97d35f34cfc4f",
     "type": "split",
     "children": [
       {
-        "id": "35614afa11c8e855",
+        "id": "ea34b1825ba7335c",
         "type": "tabs",
         "children": [
           {
-            "id": "b992bb45f5a65d7b",
+            "id": "4158730673078e0e",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +46,7 @@
             }
           },
           {
-            "id": "ea2cac2760cb7e92",
+            "id": "b0319d325c65753b",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +63,7 @@
             }
           },
           {
-            "id": "0a8ae888f007348e",
+            "id": "6fdabf0126722691",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -86,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "800ea9ac410acddc",
+    "id": "4df71711c4930dd1",
     "type": "split",
     "children": [
       {
-        "id": "3ecacc0856462910",
+        "id": "468172518df0bb5f",
         "type": "tabs",
         "children": [
           {
-            "id": "82e278cb7c71029a",
+            "id": "ff85e6add57bbf09",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "123.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,12 +108,11 @@
             }
           },
           {
-            "id": "37be7797f9b50922",
+            "id": "4a54c553e4adddba",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "123.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -127,7 +121,7 @@
             }
           },
           {
-            "id": "75db3b1efdd20694",
+            "id": "0ae00804dc3adb95",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -142,7 +136,7 @@
             }
           },
           {
-            "id": "8bb478ad84e2ae60",
+            "id": "0ddc71cb3b0bf538",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -156,12 +150,11 @@
             }
           },
           {
-            "id": "8c5d2a74c426af94",
+            "id": "5efdb26e01bb0f73",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "mysql笔记/00-总览.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -169,49 +162,13 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
-          },
-          {
-            "id": "aace8dd3a3f5b209",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
-            "id": "2e0d46e43a3befe6",
-            "type": "leaf",
-            "state": {
-              "type": "claudian-view",
-              "state": {
-                "tabWorkspace": {
-                  "version": 1,
-                  "openTabs": [
-                    {
-                      "tabId": "tab-1790152841463-ee1sefw",
-                      "conversationId": null,
-                      "draftModel": "opus"
-                    },
-                    {
-                      "tabId": "tab-1790152847407-r4jrm6o",
-                      "conversationId": "conv-1789101345190-g2lw2u4s2"
-                    }
-                  ],
-                  "activeTabId": "tab-1790152847407-r4jrm6o"
-                }
-              },
-              "icon": "bot",
-              "title": "Claudian"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 537.833251953125
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -226,53 +183,6 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "ce23a5411d9bcc3f",
-  "lastOpenFiles": [
-    "mysql笔记/03-DDL数据库操作.md",
-    "mysql笔记/04-DDL表操作-查询与创建.md",
-    "mysql笔记/06-约束Constraints.md",
-    "概率论笔记/第2章-一维随机变量及其分布/06-正态分布.md",
-    "javawab网页开发/02-javascript/06-事件监听.md",
-    "概率论笔记/00-总览.md.tmp.13492.1255c7929a65",
-    "概率论笔记/00-总览.md.tmp.13492.f0f78af5104b",
-    "概率论笔记/00-总览.md.tmp.13492.9bbc9cfef862",
-    "概率论笔记/第2章-一维随机变量及其分布/05-均匀分布.md.tmp.13492.5849a50bed83",
-    "javawab网页开发/02-javascript/05-DOM文档对象模型.md",
-    "javawab网页开发/02-javascript/04-对象与JSON.md",
-    "javawab网页开发/02-javascript/02-变量与数据类型.md",
-    "javawab网页开发/02-javascript/01-JS概述与引入.md",
-    "javawab网页开发/00-总览.md",
-    "javawab网页开发/00-总览.md.tmp.14484.b317323acac1",
-    "javawab网页开发/02-javascript/11-Vue生命周期.md",
-    "javawab网页开发/02-javascript/10-Ajax与Axios.md",
-    "javawab网页开发/02-javascript/09-Vue常用指令.md",
-    "javawab网页开发/02-javascript/09-Vue常用指令.md.tmp.14484.0474fe3d7cfa",
-    "javawab网页开发/02-javascript/08-Vue简介与引入.md",
-    "javawab网页开发/02-javascript/07-JS模块化.md",
-    "javawab网页开发/02-javascript/06-事件监听.md.tmp.14484.1b073074b2d0",
-    "javawab网页开发/02-javascript/03-函数.md",
-    "计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/02-各个硬件的工作原理.md",
-    "计算机组成原理/第1章-计算机系统概述/1.3计算机的性能指标/01-计算机的性能指标.md",
-    "计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/04-计算机系统的层次结构.md",
-    "计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/03-计算机软件.md",
-    "计算机组成原理/第1章-计算机系统概述/1.2计算机系统层次结构/01-计算机硬件的基本组成.md",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.2力矩与转动定律/01-力矩.md",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.2力矩与转动定律/02-转动定律.md",
-    "计算机组成原理/00-总览.md",
-    "大学物理课堂笔记/00-总览.md.tmp.10316.e2cdb2581678",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.2力矩与转动定律/01-力矩.md.tmp.10316.d87c66ebb46e",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.2力矩与转动定律/02-转动定律.md.tmp.10316.c2d0544fac37",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.1刚体的定轴转动/02-定轴转动的角量描述.md",
-    "大学物理课堂笔记/第4章-刚体和流体的运动/4.1刚体的定轴转动/01-刚体模型与运动形式.md",
-    "计算机组成原理/图片/1.2-各个硬件的工作原理-硬件结构图.png",
-    "计算机组成原理/计算机硬件结构图.png",
-    "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig2_Ig-Rt曲线.png",
-    "大学物理实验/第6章-设计性实验/6.2非平衡电桥测量热敏电阻的温度特性/figures/fig1_温度-Ig定标曲线.png",
-    "大学物理课堂笔记/第6章-设计性实验/figures/fig2_Ig-Rt曲线.png",
-    "大学物理课堂笔记/第6章-设计性实验/figures/fig1_温度-Ig定标曲线.png",
-    "大学物理课堂笔记/math/fig2_Ig_Rt_fit.png",
-    "大学物理课堂笔记/math/fig1_tau_Ig_fit.png",
-    "大学物理课堂笔记/math/crop_black2.png",
-    "大学物理课堂笔记/math/crop_right.png"
-  ]
+  "active": "554fbeff2a92af86",
+  "lastOpenFiles": []
 }
