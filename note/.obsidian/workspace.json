@@ -162,13 +162,34 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
+          },
+          {
+            "id": "bef4882ac73546ac",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1791304813233-80tl36y",
+                      "conversationId": "conv-1788961791000-jm96tpm6w"
+                    }
+                  ],
+                  "activeTabId": "tab-1791304813233-80tl36y"
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 450.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,6 +204,6 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "554fbeff2a92af86",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": []
 }
