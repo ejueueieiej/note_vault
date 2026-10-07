@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
+                "file": "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
+                "file": "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
+                "file": "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +190,19 @@
               "icon": "bot",
               "title": "Claudian"
             }
+          },
+          {
+            "id": "7cd8dc10e17f2436",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -211,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "554fbeff2a92af86",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": [
     "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
     "javawab网页开发/03-web后端/01-Maven入门.md",
