@@ -11,10 +11,14 @@
             "id": "554fbeff2a92af86",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "03-Maven依赖范围与常见问题"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 284.16668701171875
   },
   "right": {
     "id": "4df71711c4930dd1",
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,8 +211,13 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "bef4882ac73546ac",
+  "active": "554fbeff2a92af86",
   "lastOpenFiles": [
+    "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
+    "javawab网页开发/03-web后端/01-Maven入门.md",
+    "javawab网页开发/02-javascript/11-Vue生命周期.md.tmp.44060.d659246e5f74",
+    "javawab网页开发/00-总览.md.tmp.44060.4ff27bf82a1b",
+    "javawab网页开发/00-总览.md.tmp.44060.c8d47f38f19f",
     "javawab网页开发/00-总览.md.tmp.44060.6d55c132b017",
     "javawab网页开发/00-总览.md.tmp.44060.99b235984a10",
     "javawab网页开发/00-总览.md.tmp.44060.399102f57dc8",
@@ -217,18 +229,12 @@
     "javawab网页开发/03-web后端/11-IOC与DI常用注解.md",
     "javawab网页开发/03-web后端/11-IOC与DI常用注解.md.tmp.44060.40e3a6d378b1",
     "javawab网页开发/03-web后端/10-分层解耦与IOC-DI.md",
-    "javawab网页开发/03-web后端/10-分层解耦与IOC-DI.md.tmp.44060.d288dca7d5a2",
     "javawab网页开发/03-web后端/09-三层架构与RestController.md",
-    "javawab网页开发/03-web后端/09-三层架构与RestController.md.tmp.44060.8b7c91c11f9f",
     "javawab网页开发/03-web后端/08-JavaStream流.md",
-    "javawab网页开发/03-web后端/08-JavaStream流.md.tmp.44060.da74ac2e7fe1",
     "javawab网页开发/03-web后端/07-lombok.md",
     "javawab网页开发/03-web后端/06-HTTP协议与请求响应.md",
-    "javawab网页开发/03-web后端/06-HTTP协议与请求响应.md.tmp.44060.ef452799c53e",
     "javawab网页开发/03-web后端/05-架构模式与SpringBoot.md",
     "javawab网页开发/03-web后端/04-单元测试与JUnit.md",
-    "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md",
-    "javawab网页开发/03-web后端/02-Maven坐标与依赖.md",
-    "javawab网页开发/03-web后端/01-Maven入门.md"
+    "javawab网页开发/03-web后端/03-Maven依赖范围与常见问题.md"
   ]
 }
