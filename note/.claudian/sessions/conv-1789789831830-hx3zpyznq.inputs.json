@@ -105,7 +105,8 @@
         }
       ],
       "contentDigest": "35813dc50034d8c1e26697407cfee42918bbeea518c6be1af870eb1332170a54",
-      "providerUserMessageId": "c5a743b7-ea02-4db6-95e0-4639a102f1df"
+      "providerUserMessageId": "c5a743b7-ea02-4db6-95e0-4639a102f1df",
+      "providerAssistantMessageId": "0a00da5e-8958-4990-bec9-204043ad8ca6"
     }
   ]
 }
