@@ -181,7 +181,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1791304813233-80tl36y",
-                      "conversationId": "conv-1788961791000-jm96tpm6w"
+                      "conversationId": "conv-1789789831830-hx3zpyznq"
                     }
                   ],
                   "activeTabId": "tab-1791304813233-80tl36y"
@@ -202,7 +202,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -221,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "554fbeff2a92af86",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": [
     "概率论笔记/第3章-多维随机变量及其分布/02-二维离散型随机变量.md",
     "mysql笔记/09-DML数据操作.md",
