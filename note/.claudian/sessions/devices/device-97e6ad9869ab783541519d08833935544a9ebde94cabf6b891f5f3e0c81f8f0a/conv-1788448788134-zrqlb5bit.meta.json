@@ -10,6 +10,8 @@
     "providerSessionId": "5fe981a7-9758-45dd-b1d8-e35953779af7"
   },
   "linkedContentPath": "Java笔记",
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 3150,

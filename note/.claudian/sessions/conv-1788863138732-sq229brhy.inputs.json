@@ -211,7 +211,8 @@
         }
       ],
       "contentDigest": "2126b8396c608055df55592612893a885add75b359403133696da80eafed1bc4",
-      "providerUserMessageId": "53c1f5f0-8544-4d48-927c-f2b45754e92c"
+      "providerUserMessageId": "53c1f5f0-8544-4d48-927c-f2b45754e92c",
+      "providerAssistantMessageId": "51bad879-ef9d-481a-bdcd-741c1e174051"
     }
   ]
 }

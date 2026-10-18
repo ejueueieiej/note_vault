@@ -11,6 +11,8 @@
     "providerSessionId": "8747b2d0-be2f-4228-a9be-1476cecf2885"
   },
   "linkedContentPath": "javawab网页开发",
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 689,

@@ -11,6 +11,8 @@
     "providerSessionId": "dfafbe56-0e35-430a-b7e1-e2ebee5e9f0d"
   },
   "linkedContentPath": "计算机组成原理",
+  "isPinned": false,
+  "isArchived": true,
   "usage": {
     "model": "opus",
     "inputTokens": 203,
