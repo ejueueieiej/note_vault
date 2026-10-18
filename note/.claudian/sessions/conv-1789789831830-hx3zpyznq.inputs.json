@@ -144,7 +144,8 @@
         }
       ],
       "contentDigest": "81e6c31035a3629cf45c38ada94cfe94d8189175d4eab6d06e2cd225310f3f41",
-      "providerUserMessageId": "abda706b-2c81-4790-adf5-369d3d69cc68"
+      "providerUserMessageId": "abda706b-2c81-4790-adf5-369d3d69cc68",
+      "providerAssistantMessageId": "71a0001f-fef8-41c3-bc5f-cd960c66f93a"
     }
   ]
 }

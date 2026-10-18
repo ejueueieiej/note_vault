@@ -4,7 +4,7 @@
   "title": "概率论",
   "titleGenerationStatus": "success",
   "createdAt": 1789101345200,
-  "lastActivityAt": 1791550213375,
+  "lastActivityAt": 1792323055284,
   "sessionId": "a7d3d8ea-4545-45da-b639-bf05df26645e",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "概率论笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 485,
+    "inputTokens": 1506,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 91264,
+    "cacheReadInputTokens": 110336,
     "contextWindow": 1000000,
-    "contextTokens": 91749,
-    "percentage": 9,
+    "contextTokens": 111842,
+    "percentage": 11,
     "contextWindowIsAuthoritative": true
   }
 }
