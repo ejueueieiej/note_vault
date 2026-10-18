@@ -59,7 +59,8 @@
         }
       ],
       "contentDigest": "e3f65e9df596d9dc0729e6b04c8485f71649e41341602d7024b59835ff16873b",
-      "providerUserMessageId": "0ac4bf24-82f2-4f3c-a971-40e1e1fc5f84"
+      "providerUserMessageId": "0ac4bf24-82f2-4f3c-a971-40e1e1fc5f84",
+      "providerAssistantMessageId": "a6235195-1f7f-4c71-b797-4389c2b200ca"
     }
   ]
 }
