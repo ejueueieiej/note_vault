@@ -183,7 +183,8 @@
         }
       ],
       "contentDigest": "b7b54d843f2c276fd6f7033004da292df597b778572c0c7019eb43a14cdb459a",
-      "providerUserMessageId": "266c41cc-5b63-4425-9344-4185a75e8771"
+      "providerUserMessageId": "266c41cc-5b63-4425-9344-4185a75e8771",
+      "providerAssistantMessageId": "c17680f6-da74-4187-a04b-57304feb65f1"
     }
   ]
 }

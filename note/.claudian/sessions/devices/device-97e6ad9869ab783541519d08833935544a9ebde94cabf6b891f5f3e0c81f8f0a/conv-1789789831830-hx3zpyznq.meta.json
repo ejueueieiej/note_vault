@@ -4,7 +4,7 @@
   "title": "大物",
   "titleGenerationStatus": "success",
   "createdAt": 1789789831871,
-  "lastActivityAt": 1792398161566,
+  "lastActivityAt": 1792398534059,
   "sessionId": "c509e255-e6a2-4466-b361-ca3e78d0c737",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "大学物理课堂笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 240,
+    "inputTokens": 254,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 129920,
+    "cacheReadInputTokens": 143232,
     "contextWindow": 1000000,
-    "contextTokens": 130160,
-    "percentage": 13,
+    "contextTokens": 143486,
+    "percentage": 14,
     "contextWindowIsAuthoritative": true
   }
 }
