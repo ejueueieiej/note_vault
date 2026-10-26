@@ -265,7 +265,8 @@
         }
       ],
       "contentDigest": "1e55ad06e2e714c3e744488d43c6d1de3256fb3a4a562d5cc76057d5c3edb38f",
-      "providerUserMessageId": "3b67e5a5-11da-4cee-b257-6790110b7c32"
+      "providerUserMessageId": "3b67e5a5-11da-4cee-b257-6790110b7c32",
+      "providerAssistantMessageId": "7a22e82d-21d7-4985-b6ee-f755f20d6c35"
     }
   ]
 }
