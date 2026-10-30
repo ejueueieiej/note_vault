@@ -1,10 +1,10 @@
 {
   "id": "conv-1792323587208-5pwoc5jsp",
   "providerId": "claude",
-  "title": "根据图片整理笔记并整合补充内容分章节",
+  "title": "计网",
   "titleGenerationStatus": "success",
   "createdAt": 1792323587356,
-  "lastActivityAt": 1792324263216,
+  "lastActivityAt": 1793006276326,
   "sessionId": "6ba8571c-ccdd-465a-8ada-25191181ddab",
   "selectedModel": "opus",
   "providerState": {
