@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "计算机组成原理/00-总览.md",
+                "file": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/03-Cache替换算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-总览"
+              "title": "03-Cache替换算法"
             }
           }
         ]
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "计算机组成原理/00-总览.md",
+                "file": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/03-Cache替换算法.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "计算机组成原理/00-总览.md",
+                "file": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/03-Cache替换算法.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,7 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 716.5
+    "width": 447.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -225,8 +225,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "4158730673078e0e",
+  "active": "8b6c34f42c85fc5b",
   "lastOpenFiles": [
+    "计算机组成原理/00-总览.md",
+    "计算机组成原理/00-总览.md.tmp.33888.1f7817bb555a",
     "计算机组成原理/00-总览.md.tmp.33888.e4d9b5c22a7e",
     "计算机组成原理/00-总览.md.tmp.33888.3819873ae530",
     "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md.tmp.33888.a2c910c3c9ca",
@@ -248,8 +250,6 @@
     "计算机组成原理/00-总览.md.tmp.4176.e9b0ab8459ca",
     "计算机网络课堂笔记/第2章-物理层/06-以太网传输介质命名.md",
     "计算机组成原理/00-总览.md.tmp.4176.fbb5b1881bb3",
-    "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/01-Cache工作原理与局部性原理.md.tmp.4176.9f9ed873a44b",
-    "大学物理课堂笔记/00-总览.md.tmp.26752.4d4a2c7c92f3",
     "计算机网络课堂笔记/第2章-物理层/05-非导向型传输介质.md",
     "计算机网络课堂笔记/第2章-物理层/04-导向型传输介质.md",
     "计算机网络课堂笔记/第2章-物理层/03-编码与调制.md",
