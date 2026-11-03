@@ -206,7 +206,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -225,7 +225,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "8b6c34f42c85fc5b",
+  "active": "7cd8dc10e17f2436",
   "lastOpenFiles": [
     "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/03-Cache替换算法.md",
     "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
