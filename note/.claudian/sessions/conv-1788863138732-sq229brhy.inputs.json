@@ -497,6 +497,75 @@
       "contentDigest": "e968509cac33006742c7b978d167d3c520c63e0f3f091ead587733323a89aea0",
       "providerUserMessageId": "c9df28c1-edc6-40d2-a3ff-052d325e0eac",
       "providerAssistantMessageId": "ed5d0f35-799d-4271-abee-807f168d418d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199063565-1almjnk",
+      "userTurnOrdinal": 20,
+      "state": "accepted",
+      "localMessageId": "msg-1794199063560-wojlpxa",
+      "timestamp": 1794199063560,
+      "rawDisplayText": "那数据 Cache 有 **8 个 Cache 行又是什么意思，回答我就行了",
+      "canonicalText": "那数据 Cache 有 **8 个 Cache 行又是什么意思，回答我就行了",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "数据 Cache 有 **8 个 Cache 行**",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "8055cda6d9b4372663c43b72dedb72a1aacd6e6ef0e7183efbe0d36324d614fa",
+      "providerUserMessageId": "49a480c5-9f8c-4110-b725-06464167e8ba",
+      "providerAssistantMessageId": "78c75803-e0a5-478c-bc1c-c97697bc1c58"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199128093-hrgxgkw",
+      "userTurnOrdinal": 21,
+      "state": "accepted",
+      "localMessageId": "msg-1794199128089-hw9j4e5",
+      "timestamp": 1794199128089,
+      "rawDisplayText": "哦哦哦，所以cache在这512B之外还要分出一部分用来装地址是吗",
+      "canonicalText": "哦哦哦，所以cache在这512B之外还要分出一部分用来装地址是吗",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "数据 Cache 有 **8 个 Cache 行**",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "46637acca1e5165a0bd92ce57d79f2dca75d8d748ab11252d82335729911ea29",
+      "providerUserMessageId": "982ea39e-3e01-49de-b2d5-61b99a08e8c3",
+      "providerAssistantMessageId": "458299f9-d39e-401f-9908-742c7662cc1a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199193691-jtkyvwx",
+      "userTurnOrdinal": 22,
+      "state": "accepted",
+      "localMessageId": "msg-1794199193686-m6hzukx",
+      "timestamp": 1794199193686,
+      "rawDisplayText": "那如果按照**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。这个来，他的实际大小大概是多少呢",
+      "canonicalText": "那如果按照**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。这个来，他的实际大小大概是多少呢",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "525f28b0267b21ed019fc433d22a6eef652458f4bbc2b90af9d1326acd4ef9ca",
+      "providerUserMessageId": "b5539a5a-56f8-4727-a122-46c732332106",
+      "providerAssistantMessageId": "af12b9bd-11cb-4bd7-8468-c6d06d59de8f"
     }
   ]
 }
