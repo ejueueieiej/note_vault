@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "计算机组成原理/第4章-指令系统/4.1指令格式/01-指令格式与寻址方式.md",
+                "file": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/01-Cache工作原理与局部性原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01-指令格式与寻址方式"
+              "title": "01-Cache工作原理与局部性原理"
             }
           }
         ]
@@ -206,7 +206,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -225,11 +225,11 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "7cd8dc10e17f2436",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": [
+    "计算机组成原理/第4章-指令系统/4.1指令格式/01-指令格式与寻址方式.md",
     "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/03-Cache替换算法.md",
     "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
-    "计算机组成原理/第4章-指令系统/4.1指令格式/01-指令格式与寻址方式.md",
     "计算机组成原理/00-总览.md",
     "计算机组成原理/00-总览.md.tmp.33888.1f7817bb555a",
     "计算机组成原理/00-总览.md.tmp.33888.e4d9b5c22a7e",
