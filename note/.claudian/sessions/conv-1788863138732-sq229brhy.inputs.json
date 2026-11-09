@@ -447,6 +447,56 @@
       "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
       "providerUserMessageId": "03c441af-173b-445c-b2ea-aab3fcb13e46",
       "providerAssistantMessageId": "eb003da7-7282-48de-a340-eb071561f656"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198461104-1sn3ogl",
+      "userTurnOrdinal": 17,
+      "state": "accepted",
+      "localMessageId": "msg-1794198460996-48ueo2a",
+      "timestamp": 1794198460996,
+      "rawDisplayText": "你帮我把3.5，01当中的笔记补充完整",
+      "canonicalText": "你帮我把3.5，01当中的笔记补充完整",
+      "images": [],
+      "contentDigest": "30fed74845c234a856abdb62341420ff66921c52331e93f174351322dd1e1a38",
+      "providerUserMessageId": "fe682505-562d-4ce4-9dfc-f06433ca27d0"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198565652-c4numih",
+      "userTurnOrdinal": 18,
+      "state": "accepted",
+      "localMessageId": "msg-1794198565648-vzlk942",
+      "timestamp": 1794198565648,
+      "rawDisplayText": "说错了，是3.5-02中的预告部分补充完整",
+      "canonicalText": "说错了，是3.5-02中的预告部分补充完整",
+      "images": [],
+      "contentDigest": "4aebbf75dbe5d55b3a7f269ff91ddb7beb82c3976d3cc1ac257f46857a541b35",
+      "providerUserMessageId": "756a4f20-769a-40ed-badb-b0d8e595df2c",
+      "providerAssistantMessageId": "779a04d5-2745-40dc-aafe-62731955de7d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198818369-klfienf",
+      "userTurnOrdinal": 19,
+      "state": "accepted",
+      "localMessageId": "msg-1794198818362-bm4aw5k",
+      "timestamp": 1794198818362,
+      "rawDisplayText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。什么意思啊，这个行长是什么，为什么他是块内地址",
+      "canonicalText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。什么意思啊，这个行长是什么，为什么他是块内地址",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。",
+          "lineCount": 1,
+          "startLine": 111
+        }
+      },
+      "images": [],
+      "contentDigest": "e968509cac33006742c7b978d167d3c520c63e0f3f091ead587733323a89aea0",
+      "providerUserMessageId": "c9df28c1-edc6-40d2-a3ff-052d325e0eac",
+      "providerAssistantMessageId": "ed5d0f35-799d-4271-abee-807f168d418d"
     }
   ]
 }
