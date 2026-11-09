@@ -4,21 +4,21 @@
   "title": "计组",
   "titleGenerationStatus": "failed",
   "createdAt": 1788863138740,
-  "lastActivityAt": 1793694202097,
+  "lastActivityAt": 1794199209337,
   "sessionId": "b5eb731e-3881-421f-b338-b062859d1ee6",
-  "selectedModel": "opus",
+  "selectedModel": "fable",
   "providerState": {
     "providerSessionId": "b5eb731e-3881-421f-b338-b062859d1ee6"
   },
   "linkedContentPath": "计算机组成原理",
   "usage": {
-    "model": "opus",
-    "inputTokens": 136,
+    "model": "fable",
+    "inputTokens": 683,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 407040,
+    "cacheReadInputTokens": 262656,
     "contextWindow": 1000000,
-    "contextTokens": 407176,
-    "percentage": 41,
+    "contextTokens": 263339,
+    "percentage": 26,
     "contextWindowIsAuthoritative": true
   }
 }

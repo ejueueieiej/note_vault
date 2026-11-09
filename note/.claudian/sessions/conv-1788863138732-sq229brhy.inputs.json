@@ -431,7 +431,141 @@
         }
       ],
       "contentDigest": "5a8c36e8e52cb4445205dbb97341171ac0b1d4449f01d37121716646bbaed00e",
-      "providerUserMessageId": "21d8da9d-2755-4c4c-85ef-d0841280ff4f"
+      "providerUserMessageId": "21d8da9d-2755-4c4c-85ef-d0841280ff4f",
+      "providerAssistantMessageId": "3ee7bfd1-1c50-4298-8912-1f8bf3345e02"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1793696002076-r43zsms",
+      "userTurnOrdinal": 15,
+      "state": "accepted",
+      "localMessageId": "msg-1793696002066-j35ungq",
+      "timestamp": 1793696002066,
+      "rawDisplayText": "/model",
+      "canonicalText": "/model",
+      "images": [],
+      "contentDigest": "c9fa5cfc9c6bcb8b82fe3e0a7e9474e2c4149f80b740657a840cc2f7e5c74778",
+      "providerUserMessageId": "03c441af-173b-445c-b2ea-aab3fcb13e46",
+      "providerAssistantMessageId": "eb003da7-7282-48de-a340-eb071561f656"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198461104-1sn3ogl",
+      "userTurnOrdinal": 17,
+      "state": "accepted",
+      "localMessageId": "msg-1794198460996-48ueo2a",
+      "timestamp": 1794198460996,
+      "rawDisplayText": "你帮我把3.5，01当中的笔记补充完整",
+      "canonicalText": "你帮我把3.5，01当中的笔记补充完整",
+      "images": [],
+      "contentDigest": "30fed74845c234a856abdb62341420ff66921c52331e93f174351322dd1e1a38",
+      "providerUserMessageId": "fe682505-562d-4ce4-9dfc-f06433ca27d0"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198565652-c4numih",
+      "userTurnOrdinal": 18,
+      "state": "accepted",
+      "localMessageId": "msg-1794198565648-vzlk942",
+      "timestamp": 1794198565648,
+      "rawDisplayText": "说错了，是3.5-02中的预告部分补充完整",
+      "canonicalText": "说错了，是3.5-02中的预告部分补充完整",
+      "images": [],
+      "contentDigest": "4aebbf75dbe5d55b3a7f269ff91ddb7beb82c3976d3cc1ac257f46857a541b35",
+      "providerUserMessageId": "756a4f20-769a-40ed-badb-b0d8e595df2c",
+      "providerAssistantMessageId": "779a04d5-2745-40dc-aafe-62731955de7d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794198818369-klfienf",
+      "userTurnOrdinal": 19,
+      "state": "accepted",
+      "localMessageId": "msg-1794198818362-bm4aw5k",
+      "timestamp": 1794198818362,
+      "rawDisplayText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。什么意思啊，这个行长是什么，为什么他是块内地址",
+      "canonicalText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。什么意思啊，这个行长是什么，为什么他是块内地址",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。",
+          "lineCount": 1,
+          "startLine": 111
+        }
+      },
+      "images": [],
+      "contentDigest": "e968509cac33006742c7b978d167d3c520c63e0f3f091ead587733323a89aea0",
+      "providerUserMessageId": "c9df28c1-edc6-40d2-a3ff-052d325e0eac",
+      "providerAssistantMessageId": "ed5d0f35-799d-4271-abee-807f168d418d"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199063565-1almjnk",
+      "userTurnOrdinal": 20,
+      "state": "accepted",
+      "localMessageId": "msg-1794199063560-wojlpxa",
+      "timestamp": 1794199063560,
+      "rawDisplayText": "那数据 Cache 有 **8 个 Cache 行又是什么意思，回答我就行了",
+      "canonicalText": "那数据 Cache 有 **8 个 Cache 行又是什么意思，回答我就行了",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "数据 Cache 有 **8 个 Cache 行**",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "8055cda6d9b4372663c43b72dedb72a1aacd6e6ef0e7183efbe0d36324d614fa",
+      "providerUserMessageId": "49a480c5-9f8c-4110-b725-06464167e8ba",
+      "providerAssistantMessageId": "78c75803-e0a5-478c-bc1c-c97697bc1c58"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199128093-hrgxgkw",
+      "userTurnOrdinal": 21,
+      "state": "accepted",
+      "localMessageId": "msg-1794199128089-hw9j4e5",
+      "timestamp": 1794199128089,
+      "rawDisplayText": "哦哦哦，所以cache在这512B之外还要分出一部分用来装地址是吗",
+      "canonicalText": "哦哦哦，所以cache在这512B之外还要分出一部分用来装地址是吗",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "数据 Cache 有 **8 个 Cache 行**",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "46637acca1e5165a0bd92ce57d79f2dca75d8d748ab11252d82335729911ea29",
+      "providerUserMessageId": "982ea39e-3e01-49de-b2d5-61b99a08e8c3",
+      "providerAssistantMessageId": "458299f9-d39e-401f-9908-742c7662cc1a"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1794199193691-jtkyvwx",
+      "userTurnOrdinal": 22,
+      "state": "accepted",
+      "localMessageId": "msg-1794199193686-m6hzukx",
+      "timestamp": 1794199193686,
+      "rawDisplayText": "那如果按照**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。这个来，他的实际大小大概是多少呢",
+      "canonicalText": "那如果按照**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。这个来，他的实际大小大概是多少呢",
+      "context": {
+        "editorSelection": {
+          "notePath": "计算机组成原理/第3章-存储系统/3.5高速缓冲存储器/02-Cache性能分析与三个核心问题.md",
+          "mode": "selection",
+          "selectedText": "**题目设定**：主存地址空间 256MB，按字节编址；数据 Cache 有 **8 个 Cache 行**，行长 64B。",
+          "lineCount": 1,
+          "startLine": 133
+        }
+      },
+      "images": [],
+      "contentDigest": "525f28b0267b21ed019fc433d22a6eef652458f4bbc2b90af9d1326acd4ef9ca",
+      "providerUserMessageId": "b5539a5a-56f8-4727-a122-46c732332106",
+      "providerAssistantMessageId": "af12b9bd-11cb-4bd7-8468-c6d06d59de8f"
     }
   ]
 }
