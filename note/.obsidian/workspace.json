@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 284.16668701171875
+    "width": 254.83334350585938
   },
   "right": {
     "id": "4df71711c4930dd1",
@@ -180,14 +180,6 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1792398136622-3j7ywgt",
-                      "conversationId": "conv-1789789831830-hx3zpyznq"
-                    },
-                    {
-                      "tabId": "tab-1793694084429-00rgcnj",
-                      "conversationId": "conv-1788863138732-sq229brhy"
-                    },
-                    {
                       "tabId": "tab-1794199753373-kfsp58l",
                       "conversationId": "conv-1792323587208-5pwoc5jsp"
                     }
@@ -210,7 +202,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -229,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "7cd8dc10e17f2436",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": [
     "计算机网络课堂笔记/第3章-数据链路层/02-组帧方法.md",
     "计算机网络课堂笔记/第2章-物理层/08-物理层接口特性.md",
