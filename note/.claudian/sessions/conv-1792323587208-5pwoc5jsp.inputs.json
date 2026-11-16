@@ -334,7 +334,8 @@
         }
       ],
       "contentDigest": "b98a97fdb886b3f529a767a795ac5d039b25059687d269642857bc2534cc9ae1",
-      "providerUserMessageId": "cd24c8c0-6b51-4adf-837a-5b18e13e3e24"
+      "providerUserMessageId": "cd24c8c0-6b51-4adf-837a-5b18e13e3e24",
+      "providerAssistantMessageId": "88fc7ec2-fdbd-420f-875b-2c3be1229414"
     }
   ]
 }
