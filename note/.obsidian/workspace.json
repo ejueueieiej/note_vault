@@ -178,9 +178,13 @@
                     {
                       "tabId": "tab-1794199753373-kfsp58l",
                       "conversationId": "conv-1792323587208-5pwoc5jsp"
+                    },
+                    {
+                      "tabId": "tab-1795423157244-mnemdxh",
+                      "conversationId": "conv-1789789831830-hx3zpyznq"
                     }
                   ],
-                  "activeTabId": "tab-1794199753373-kfsp58l"
+                  "activeTabId": "tab-1795423157244-mnemdxh"
                 }
               },
               "icon": "bot",
@@ -198,11 +202,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 364.5
+    "width": 698.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "24936a8e31b4e5c0",
+  "active": "bef4882ac73546ac",
   "lastOpenFiles": [
     "javawab网页开发/03-web后端/11-IOC与DI常用注解.md",
     "计算机网络课堂笔记/第2章-物理层/02-信道的极限容量.md",
