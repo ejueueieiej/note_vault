@@ -4,7 +4,7 @@
   "title": "计组",
   "titleGenerationStatus": "failed",
   "createdAt": 1788863138740,
-  "lastActivityAt": 1794199209337,
+  "lastActivityAt": 1795423990448,
   "sessionId": "b5eb731e-3881-421f-b338-b062859d1ee6",
   "selectedModel": "fable",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "计算机组成原理",
   "usage": {
     "model": "fable",
-    "inputTokens": 683,
+    "inputTokens": 355,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 262656,
+    "cacheReadInputTokens": 292480,
     "contextWindow": 1000000,
-    "contextTokens": 263339,
-    "percentage": 26,
+    "contextTokens": 292835,
+    "percentage": 29,
     "contextWindowIsAuthoritative": true
   }
 }
