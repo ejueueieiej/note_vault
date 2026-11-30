@@ -4,7 +4,7 @@
   "title": "计网",
   "titleGenerationStatus": "success",
   "createdAt": 1792323587356,
-  "lastActivityAt": 1793626927912,
+  "lastActivityAt": 1794803660144,
   "sessionId": "6ba8571c-ccdd-465a-8ada-25191181ddab",
   "selectedModel": "opus",
   "providerState": {
@@ -13,12 +13,12 @@
   "linkedContentPath": "计算机网络课堂笔记",
   "usage": {
     "model": "opus",
-    "inputTokens": 530,
+    "inputTokens": 734,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 278656,
+    "cacheReadInputTokens": 368896,
     "contextWindow": 1000000,
-    "contextTokens": 279186,
-    "percentage": 28,
+    "contextTokens": 369630,
+    "percentage": 37,
     "contextWindowIsAuthoritative": true
   }
 }
