@@ -202,12 +202,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 698.5,
-    "collapsed": true
+    "width": 698.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,7 +221,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "c2e4d25d6419d561",
+  "active": "7cd8dc10e17f2436",
   "lastOpenFiles": [
     "计算机网络课堂笔记/第3章-数据链路层/介质访问控制/13-随机访问ALOHA与CSMA.md",
     "计算机网络课堂笔记/第3章-数据链路层/局域网/16-VLAN虚拟局域网.md",
