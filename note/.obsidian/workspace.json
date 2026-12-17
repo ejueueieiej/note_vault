@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b33f5e437899cf8a",
+        "id": "91ada24080144f96",
         "type": "tabs",
         "children": [
           {
-            "id": "20e0323133fbd0be",
+            "id": "16e7976518d3865e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "计算机网络课堂笔记/第4章-网络层/4.2IPv4/02-IPv4数据报格式.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02-IPv4数据报格式"
-            }
-          },
-          {
-            "id": "0fe68b080e692db7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:E:/.dsh/skills/chinese-thesis-workbench__chinese-thesis-workbench-中文论文工作台/SKILL.md",
+                "file": "计算机网络课堂笔记/第2章-物理层/02-信道的极限容量.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SKILL"
-            }
-          },
-          {
-            "id": "315ac79671b8f566",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:E:/.dsh/AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
+              "title": "02-信道的极限容量"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -251,15 +222,19 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "315ac79671b8f566",
+  "active": "16e7976518d3865e",
   "lastOpenFiles": [
+    "计算机网络课堂笔记/第2章-物理层/03-编码与调制.md",
+    "计算机网络课堂笔记/第2章-物理层/06-以太网传输介质命名.md",
+    "file:E:/.dsh/AGENTS.md",
+    "计算机网络课堂笔记/第4章-网络层/4.2IPv4/02-IPv4数据报格式.md",
+    "file:E:/.dsh/skills/chinese-thesis-workbench__chinese-thesis-workbench-中文论文工作台/SKILL.md",
     "计算机网络课堂笔记/第3章-数据链路层/点对点信道/04PPP协议/18-PPP协议.md",
     "计算机网络课堂笔记/第4章-网络层/4.4路由协议/13-BGP协议.md",
     "计算机网络课堂笔记/第4章-网络层/4.4路由协议/12-OSPF协议.md",
     "计算机网络课堂笔记/第4章-网络层/4.4路由协议/11-路由协议概述与RIP.md",
     "计算机网络课堂笔记/第4章-网络层/4.2IPv4/04-子网划分与子网掩码.md",
     "计算机网络课堂笔记/第4章-网络层/4.2IPv4/03-IP地址分类与特殊地址.md",
-    "计算机网络课堂笔记/第4章-网络层/4.2IPv4/02-IPv4数据报格式.md",
     "计算机网络课堂笔记/第4章-网络层/4.1网络层的功能/01-网络层的功能.md",
     "计算机网络课堂笔记/第4章-网络层/4.6网络层设备/15-路由器与转发表.md",
     "计算机网络课堂笔记/第4章-网络层/4.5IP多播与移动IP/14-IP多播与移动IP.md",
@@ -287,10 +262,6 @@
     "计算机网络课堂笔记/图片/3.6-VLAN与无线局域网802.11.png",
     "计算机网络课堂笔记/图片/3.6-以太网MAC帧与VLAN.png",
     "计算机网络课堂笔记/第3章-数据链路层/01-数据链路层的功能.md",
-    "大学物理课堂笔记/第11章-恒定磁场/11.5磁通量/01-磁通量与磁场的高斯定理.md",
-    "大学物理课堂笔记/第11章-恒定磁场/11.7洛伦兹力与安培力/02-安培力与载流导线受力.md",
-    "大学物理课堂笔记/第11章-恒定磁场/11.7洛伦兹力与安培力/01-洛伦兹力与带电粒子的运动.md",
-    "大学物理课堂笔记/第11章-恒定磁场/11.6安培环路定理/01-安培环路定理.md",
     "计算机网络课堂笔记/第3章-数据链路层/点对点信道/03可靠传输+流量控制",
     "计算机网络课堂笔记/第3章-数据链路层/点对点信道/01组帧",
     "计算机网络课堂笔记/图片/3.5-码分复用CDM-思维导图.png",
