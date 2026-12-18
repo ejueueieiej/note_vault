@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="600" viewBox="0 0 940 600" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <defs>
+    <marker id="ax" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="600" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#0f172a">慢开始、拥塞避免与超时处理</text>
+
+  <!-- 图例 -->
+  <rect x="690" y="46" width="14" height="14" rx="3" fill="#3b82f6"/>
+  <text x="710" y="58" font-size="13" fill="#334155">慢开始</text>
+  <rect x="780" y="46" width="14" height="14" rx="3" fill="#8b5cf6"/>
+  <text x="800" y="58" font-size="13" fill="#334155">拥塞避免</text>
+
+  <!-- 阶段底色 -->
+  <rect x="95" y="100" width="160" height="370" fill="#3b82f6" opacity="0.10"/>
+  <rect x="255" y="100" width="320" height="370" fill="#8b5cf6" opacity="0.10"/>
+  <rect x="615" y="100" width="160" height="370" fill="#3b82f6" opacity="0.10"/>
+  <rect x="775" y="100" width="80" height="370" fill="#8b5cf6" opacity="0.10"/>
+
+  <!-- 坐标轴 -->
+  <line x1="95" y1="470" x2="885" y2="470" stroke="#0f172a" stroke-width="2" marker-end="url(#ax)"/>
+  <line x1="95" y1="470" x2="95" y2="88" stroke="#0f172a" stroke-width="2" marker-end="url(#ax)"/>
+  <text x="878" y="496" text-anchor="end" font-size="13" fill="#0f172a">传输轮次（RTT）</text>
+  <text x="102" y="82" font-size="13" fill="#0f172a">cwnd（MSS）</text>
+
+  <!-- x 刻度 -->
+  <g font-size="12" fill="#475569" text-anchor="middle">
+    <line x1="95" y1="470" x2="95" y2="476" stroke="#475569"/><text x="95" y="492">0</text>
+    <line x1="175" y1="470" x2="175" y2="476" stroke="#475569"/><text x="175" y="492">2</text>
+    <line x1="255" y1="470" x2="255" y2="476" stroke="#475569"/><text x="255" y="492">4</text>
+    <line x1="335" y1="470" x2="335" y2="476" stroke="#475569"/><text x="335" y="492">6</text>
+    <line x1="415" y1="470" x2="415" y2="476" stroke="#475569"/><text x="415" y="492">8</text>
+    <line x1="495" y1="470" x2="495" y2="476" stroke="#475569"/><text x="495" y="492">10</text>
+    <line x1="575" y1="470" x2="575" y2="476" stroke="#475569"/><text x="575" y="492">12</text>
+    <line x1="655" y1="470" x2="655" y2="476" stroke="#475569"/><text x="655" y="492">14</text>
+    <line x1="735" y1="470" x2="735" y2="476" stroke="#475569"/><text x="735" y="492">16</text>
+    <line x1="815" y1="470" x2="815" y2="476" stroke="#475569"/><text x="815" y="492">18</text>
+  </g>
+  <!-- y 刻度 -->
+  <g font-size="12" fill="#475569" text-anchor="end">
+    <line x1="89" y1="410" x2="95" y2="410" stroke="#475569"/><text x="85" y="414">4</text>
+    <line x1="89" y1="350" x2="95" y2="350" stroke="#475569"/><text x="85" y="354">8</text>
+    <line x1="89" y1="290" x2="95" y2="290" stroke="#475569"/><text x="85" y="294">12</text>
+    <line x1="89" y1="230" x2="95" y2="230" stroke="#475569"/><text x="85" y="234">16</text>
+    <line x1="89" y1="170" x2="95" y2="170" stroke="#475569"/><text x="85" y="174">20</text>
+    <line x1="89" y1="110" x2="95" y2="110" stroke="#475569"/><text x="85" y="114">24</text>
+  </g>
+
+  <!-- 门限线 -->
+  <line x1="95" y1="230" x2="575" y2="230" stroke="#64748b" stroke-width="1.6" stroke-dasharray="8,5"/>
+  <text x="102" y="222" font-size="12" fill="#475569">ssthresh 初始 = 16</text>
+  <line x1="575" y1="290" x2="880" y2="290" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="8,5"/>
+  <text x="628" y="282" font-size="12" fill="#dc2626">新 ssthresh = 12</text>
+
+  <!-- 曲线：慢开始1 -->
+  <polyline points="95,455 135,440 175,410 215,350 255,230" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <!-- 拥塞避免1 -->
+  <polyline points="255,230 295,215 335,200 375,185 415,170 455,155 495,140 535,125 575,110" fill="none" stroke="#8b5cf6" stroke-width="3"/>
+  <!-- 超时骤降 -->
+  <line x1="575" y1="110" x2="615" y2="455" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <!-- 慢开始2 -->
+  <polyline points="615,455 655,440 695,410 735,350 775,290" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <!-- 拥塞避免2（延续） -->
+  <polyline points="775,290 815,275 855,260" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-dasharray="8,5"/>
+
+  <!-- 数据点 -->
+  <g fill="#3b82f6">
+    <circle cx="95" cy="455" r="4"/><circle cx="135" cy="440" r="4"/><circle cx="175" cy="410" r="4"/><circle cx="215" cy="350" r="4"/><circle cx="255" cy="230" r="4"/>
+    <circle cx="615" cy="455" r="4"/><circle cx="655" cy="440" r="4"/><circle cx="695" cy="410" r="4"/><circle cx="735" cy="350" r="4"/><circle cx="775" cy="290" r="4"/>
+  </g>
+  <g fill="#8b5cf6">
+    <circle cx="295" cy="215" r="4"/><circle cx="335" cy="200" r="4"/><circle cx="375" cy="185" r="4"/><circle cx="415" cy="170" r="4"/><circle cx="455" cy="155" r="4"/><circle cx="495" cy="140" r="4"/><circle cx="535" cy="125" r="4"/><circle cx="575" cy="110" r="4"/>
+    <circle cx="815" cy="275" r="4"/><circle cx="855" cy="260" r="4"/>
+  </g>
+
+  <!-- 阶段标注 -->
+  <text x="152" y="305" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">慢开始</text>
+  <text x="152" y="323" text-anchor="middle" font-size="12" fill="#2563eb">（每 RTT 翻倍）</text>
+  <text x="400" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c3aed">拥塞避免（每 RTT +1）</text>
+  <text x="640" y="88" font-size="14" font-weight="bold" fill="#dc2626">网络拥塞（超时）</text>
+  <text x="640" y="106" font-size="12" fill="#dc2626">ssthresh = 24/2 = 12，cwnd = 1</text>
+  <text x="680" y="322" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">慢开始</text>
+  <text x="818" y="242" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">拥塞避免</text>
+
+  <!-- 底部说明 -->
+  <rect x="60" y="520" width="820" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="470" y="548" text-anchor="middle" font-size="13" fill="#334155">超时（严重拥塞）：ssthresh = cwnd/2，cwnd = 1，重新进入慢开始</text>
+  <text x="470" y="576" text-anchor="middle" font-size="13" fill="#334155">收到 3 个冗余 ACK（快重传）：ssthresh = cwnd/2，cwnd = cwnd/2，转入拥塞避免（不回 1）</text>
+</svg>
