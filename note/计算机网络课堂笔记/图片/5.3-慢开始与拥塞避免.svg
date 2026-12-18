@@ -22,7 +22,7 @@
   <!-- 坐标轴 -->
   <line x1="95" y1="470" x2="885" y2="470" stroke="#0f172a" stroke-width="2" marker-end="url(#ax)"/>
   <line x1="95" y1="470" x2="95" y2="88" stroke="#0f172a" stroke-width="2" marker-end="url(#ax)"/>
-  <text x="878" y="496" text-anchor="end" font-size="13" fill="#0f172a">传输轮次（RTT）</text>
+  <text x="878" y="512" text-anchor="end" font-size="13" fill="#0f172a">传输轮次（RTT）</text>
   <text x="102" y="82" font-size="13" fill="#0f172a">cwnd（MSS）</text>
 
   <!-- x 刻度 -->
